@@ -33,39 +33,47 @@
     <section id="panel-findings" class="panel">
       <div class="card">
         <h2>Filters</h2>
-        <div class="filters" id="filters">
-          <label>Area
-            <select id="f-area"><option value="">All areas</option></select>
-          </label>
-          <label>Competitor type
-            <select id="f-type"><option value="">All types</option></select>
-          </label>
-          <label>Competitor / entity
-            <select id="f-entity"><option value="">All entities</option></select>
-          </label>
-          <label>Start date
-            <input type="date" id="f-start" />
-          </label>
-          <label>End date
-            <input type="date" id="f-end" />
-          </label>
-          <label>Month
-            <select id="f-month"><option value="">Any month</option></select>
-          </label>
-          <label>Quarter
-            <select id="f-quarter">
-              <option value="">Any quarter</option>
-              <option value="2026-Q4">2026 Q4</option>
-              <option value="2026-Q3">2026 Q3</option>
-              <option value="2026-Q2">2026 Q2</option>
-              <option value="2026-Q1">2026 Q1</option>
-            </select>
-          </label>
-          <label>Year
-            <select id="f-year"><option value="">Any year</option><option value="2026">2026</option></select>
-          </label>
+        <div class="filter-rows" id="filters">
+          <div class="filter-row">
+            <label class="keyword-filter">Keyword
+              <input type="search" id="f-keyword" placeholder="Search findings by keyword" />
+            </label>
+            <label>Area
+              <select id="f-area"><option value="">All areas</option></select>
+            </label>
+          </div>
+          <div class="filter-row">
+            <label>Competitor type
+              <select id="f-type"><option value="">All types</option></select>
+            </label>
+            <label>Competitor
+              <select id="f-entity"><option value="">All competitors</option></select>
+            </label>
+          </div>
+          <div class="filter-row filter-row-period">
+            <label>Start date
+              <input type="date" id="f-start" />
+            </label>
+            <label>End date
+              <input type="date" id="f-end" />
+            </label>
+            <label>Month
+              <select id="f-month"><option value="">Any month</option></select>
+            </label>
+            <label>Quarter
+              <select id="f-quarter">
+                <option value="">Any quarter</option>
+                <option value="2026-Q4">2026 Q4</option>
+                <option value="2026-Q3">2026 Q3</option>
+                <option value="2026-Q2">2026 Q2</option>
+                <option value="2026-Q1">2026 Q1</option>
+              </select>
+            </label>
+            <label>Year
+              <select id="f-year"><option value="">Any year</option><option value="2026">2026</option></select>
+            </label>
+          </div>
         </div>
-        <div class="quick-range" id="quickRange"></div>
         <p class="muted" id="filterCount"></p>
       </div>
       <div class="finding-grid" id="findingList"></div>
@@ -74,14 +82,20 @@
     <section id="panel-top" class="panel active">
       <div class="card">
         <h2>Top moves</h2>
-        <p class="muted">Ranked by uniqueness versus peers and market impact. Select a week or a month (This month, or an earlier month such as Nov 2026), and one or more areas. If the previous full week is too short for a meaningful summary, the site opens on the monthly view. Use Expand on a move to open the full analysis.</p>
-        <div class="filters">
-          <label>Week
-            <select id="top-week"></select>
-          </label>
-          <label>Month
-            <select id="top-month"></select>
-          </label>
+        <p class="muted">Ranked by uniqueness versus peers and market impact. Select a week or a month, and one or more areas. If the previous full week is too short for a meaningful summary, the site opens on the monthly view. Use Expand on a move to open the full analysis.</p>
+        <div class="period-control" id="top-period">
+          <div class="period-seg" role="group" aria-label="Period type">
+            <button type="button" data-mode="week">Week</button>
+            <button type="button" data-mode="month">Month</button>
+          </div>
+          <div class="period-nav">
+            <button type="button" class="period-prev" aria-label="Previous period">‹</button>
+            <button type="button" class="period-label" aria-haspopup="dialog" aria-expanded="false"></button>
+            <button type="button" class="period-next" aria-label="Next period">›</button>
+          </div>
+          <div class="period-picker" hidden></div>
+          <select id="top-week" hidden></select>
+          <select id="top-month" hidden></select>
         </div>
         <div class="area-picks" id="top-areas" aria-label="Areas"></div>
       </div>

@@ -1464,39 +1464,10 @@ window.__SME_INSIGHT_DATA__ = {
   fillSelect($("f-type"), types);
   fillSelect($("f-entity"), entities);
   fillSelect($("f-month"), months);
-  // top-month filled below with This month + previous months
+  // top-month filled below with month names such as Dec 2026
 
   $("f-start").value = meta.coverageStart;
   $("f-end").value = meta.coverageEnd;
-
-  // Quick ranges
-  const qr = $("quickRange");
-  const quickButtons = [
-    { id: "all", label: "Full coverage", start: meta.coverageStart, end: meta.coverageEnd },
-    ...weeks.map((w) => ({
-      id: w.weekOf,
-      label: w.label.replace("Week of ", ""),
-      start: w.range.start,
-      end: w.range.end,
-    })),
-  ];
-  quickButtons.forEach((b, i) => {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.textContent = b.label;
-    if (i === 0) btn.classList.add("active");
-    btn.addEventListener("click", () => {
-      qr.querySelectorAll("button").forEach((x) => x.classList.remove("active"));
-      btn.classList.add("active");
-      $("f-start").value = b.start;
-      $("f-end").value = b.end;
-      $("f-month").value = "";
-      $("f-quarter").value = "";
-      $("f-year").value = "";
-      renderFindings();
-    });
-    qr.appendChild(btn);
-  });
 
   function inQuarter(dateStr, q) {
     if (!q) return true;
@@ -1547,7 +1518,17 @@ window.__SME_INSIGHT_DATA__ = {
       .replace(/"/g, "&quot;");
   }
 
+  function findingText(f) {
+    const points = Array.isArray(f.keyPoints) ? f.keyPoints.join(" ") : "";
+    return [
+      f.title, f.summary, f.keyPoint, points, f.customerMeaning, f.bankImplication,
+      f.targetCustomer, f.entity, f.area, f.competitorType, f.highlight, f.sourceName, f.announcementDate
+    ].filter(Boolean).join(" ").replace(/\*\*/g, "").toLowerCase();
+  }
+
   function filteredFindings() {
+    const keyword = ($("f-keyword").value || "").trim().toLowerCase();
+    const terms = keyword ? keyword.split(/\s+/) : [];
     const area = $("f-area").value;
     const type = $("f-type").value;
     const entity = $("f-entity").value;
@@ -1566,6 +1547,10 @@ window.__SME_INSIGHT_DATA__ = {
         if (month && !f.announcementDate.startsWith(month)) return false;
         if (year && !f.announcementDate.startsWith(year)) return false;
         if (!inQuarter(f.announcementDate, quarter)) return false;
+        if (terms.length) {
+          const haystack = findingText(f);
+          if (!terms.every((term) => haystack.includes(term))) return false;
+        }
         return true;
       })
       .sort((a, b) => b.announcementDate.localeCompare(a.announcementDate));
@@ -1582,6 +1567,7 @@ window.__SME_INSIGHT_DATA__ = {
   ["f-area", "f-type", "f-entity", "f-start", "f-end", "f-month", "f-quarter", "f-year"].forEach((id) => {
     $(id).addEventListener("change", renderFindings);
   });
+  $("f-keyword").addEventListener("input", renderFindings);
   renderFindings();
 
   // Top market moves: week and month filters, short ranked list, click for full analysis
@@ -1651,7 +1637,7 @@ window.__SME_INSIGHT_DATA__ = {
   monthSelect.appendChild(monthPlaceholder);
   const thisOpt = document.createElement("option");
   thisOpt.value = thisMonth;
-  thisOpt.textContent = "This month";
+  thisOpt.textContent = monthLabel(thisMonth);
   monthSelect.appendChild(thisOpt);
   coverageMonths
     .filter((ym) => ym < thisMonth)
@@ -1684,8 +1670,7 @@ window.__SME_INSIGHT_DATA__ = {
   }
 
   function selectedAreas(containerId) {
-    const checked = [...$(containerId).querySelectorAll("input:checked")].map((el) => el.value);
-    return checked.length ? checked : meta.areas.slice();
+    return [...$(containerId).querySelectorAll("input:checked")].map((el) => el.value);
   }
 
   const CROSS_BORDER = {
@@ -1857,8 +1842,15 @@ window.__SME_INSIGHT_DATA__ = {
     const ranked = items.slice(0, 5);
 
     const weekMeta = weeks.find((w) => w.weekOf === week);
-    const gaps = weekMeta && weekMeta.gaps && weekMeta.gaps.length
-      ? '<div class="gap-note"><strong>Gaps:</strong> ' + weekMeta.gaps.map(escapeHtml).join(" ") + "</div>"
+    const visibleGaps = weekMeta && weekMeta.gaps
+      ? weekMeta.gaps.filter((gap) => {
+          if (!chosen.length) return false;
+          if (gap === "No confirmed findings in this week.") return items.length === 0;
+          return chosen.some((area) => gap.includes(area));
+        })
+      : [];
+    const gaps = visibleGaps.length
+      ? '<div class="gap-note"><strong>Gaps:</strong> ' + visibleGaps.map(escapeHtml).join(" ") + "</div>"
       : "";
 
     const note = (!userChosePeriod && fallbackNote)
@@ -1867,7 +1859,7 @@ window.__SME_INSIGHT_DATA__ = {
 
     const periodLabel = week
       ? escapeHtml(weekMeta ? weekMeta.label : week)
-      : escapeHtml(month === thisMonth ? "This month (" + monthLabel(month) + ")" : monthLabel(month));
+      : escapeHtml(monthLabel(month));
 
     const heading =
       '<p class="muted">Showing: <strong>' + periodLabel +
@@ -1895,7 +1887,7 @@ window.__SME_INSIGHT_DATA__ = {
           '<div class="move-full">' + renderFindingCard(f) + "</div>" +
           "</details>"
         ).join("")
-      : '<div class="empty">No confirmed moves for this filter.</div>';
+      : chosen.length ? '<div class="empty">No confirmed moves for this filter.</div>' : '<div class="empty">Select at least one area to see results.</div>';
 
     $("topList").innerHTML = note + heading + executiveHtml(ranked) + gaps + summaryHtml + listHtml;
   }
@@ -1928,9 +1920,19 @@ window.__SME_INSIGHT_DATA__ = {
   $("commsPanel").innerHTML =
     '<div class="card"><h2>Top market exposure</h2>' +
     '<p class="muted">' + escapeHtml(commercialisation.notes || "") + "</p>" +
-    '<div class="filters">' +
-    '<label>Week <select id="comms-week"></select></label>' +
-    '<label>Month <select id="comms-month"></select></label>' +
+    '<div class="period-control" id="comms-period">' +
+    '<div class="period-seg" role="group" aria-label="Period type">' +
+    '<button type="button" data-mode="week">Week</button>' +
+    '<button type="button" data-mode="month">Month</button>' +
+    "</div>" +
+    '<div class="period-nav">' +
+    '<button type="button" class="period-prev" aria-label="Previous period">‹</button>' +
+    '<button type="button" class="period-label" aria-haspopup="dialog" aria-expanded="false"></button>' +
+    '<button type="button" class="period-next" aria-label="Next period">›</button>' +
+    "</div>" +
+    '<div class="period-picker" hidden></div>' +
+    '<select id="comms-week" hidden></select>' +
+    '<select id="comms-month" hidden></select>' +
     "</div>" +
     '<div class="area-picks" id="comms-areas" aria-label="Areas"></div></div>' +
     '<h3 style="margin:8px 0">Estimated marketing intensity</h3>' +
@@ -1982,7 +1984,7 @@ window.__SME_INSIGHT_DATA__ = {
           '<div class="card"><div class="rank"><div class="rank-num">' + (i + 1) + '</div><div>' +
           "<h3>" + escapeHtml(c.entity) + "</h3>" +
           '<p class="estimate">' + escapeHtml(c.estimateLevel) + " · " + escapeHtml(c.competitorType) + "</p>" +
-          '<div class="chips">' + (c.areas || []).map((a) => '<span class="chip ' + areaClass(a) + '">' + escapeHtml(a) + "</span>").join("") + "</div>" +
+          '<div class="chips">' + (c.areas || []).filter((a) => chosen.includes(a)).map((a) => '<span class="chip ' + areaClass(a) + '">' + escapeHtml(a) + "</span>").join("") + "</div>" +
           "<p><strong>Channels featured</strong></p><ul>" +
           c.channels.map((ch) => {
             const name = typeof ch === "string" ? ch : ch.name;
@@ -1992,7 +1994,7 @@ window.__SME_INSIGHT_DATA__ = {
           }).join("") +
           "</ul></div></div></div>"
         ).join("")
-      : '<div class="empty">No marketing items for the selected period and areas.</div>';
+      : chosen.length ? '<div class="empty">No marketing items for the selected period and areas.</div>' : '<div class="empty">Select at least one area to see results.</div>';
   }
 
   areaPicker("comms-areas");
@@ -2008,6 +2010,207 @@ window.__SME_INSIGHT_DATA__ = {
     renderComms();
   });
   renderComms();
+
+
+  const weeksSorted = weeks.slice().sort((a, b) => a.weekOf.localeCompare(b.weekOf));
+  const monthChoices = coverageMonths.slice();
+  if (!monthChoices.includes(thisMonth)) monthChoices.push(thisMonth);
+  monthChoices.sort();
+
+  function shortMonthName(ym) {
+    return monthLabel(ym).split(" ")[0];
+  }
+
+  function weekRangeLabel(w) {
+    const s = w.range.start;
+    const e = w.range.end;
+    const sd = String(Number(s.slice(8, 10)));
+    const ed = String(Number(e.slice(8, 10)));
+    const sm = shortMonthName(s.slice(0, 7));
+    const em = shortMonthName(e.slice(0, 7));
+    const sy = s.slice(0, 4);
+    const ey = e.slice(0, 4);
+    if (s.slice(0, 7) === e.slice(0, 7)) return sd + "–" + ed + " " + em + " " + ey;
+    if (sy === ey) return sd + " " + sm + "–" + ed + " " + em + " " + ey;
+    return sd + " " + sm + " " + sy + "–" + ed + " " + em + " " + ey;
+  }
+
+  function weekGroupMonth(w) {
+    const counts = {};
+    let cur = w.range.start;
+    while (cur <= w.range.end) {
+      const ym = cur.slice(0, 7);
+      counts[ym] = (counts[ym] || 0) + 1;
+      cur = addDays(cur, 1);
+    }
+    return Object.keys(counts).sort((a, b) => counts[b] - counts[a] || b.localeCompare(a))[0];
+  }
+
+  function bindPeriodControl(root, weekSel, monthSel, onChange) {
+    const segWeek = root.querySelector('[data-mode="week"]');
+    const segMonth = root.querySelector('[data-mode="month"]');
+    const prev = root.querySelector(".period-prev");
+    const next = root.querySelector(".period-next");
+    const label = root.querySelector(".period-label");
+    const picker = root.querySelector(".period-picker");
+
+    function mode() {
+      return weekSel.value ? "week" : "month";
+    }
+
+    function closePicker() {
+      picker.hidden = true;
+      label.setAttribute("aria-expanded", "false");
+    }
+
+    function renderPicker() {
+      if (mode() === "month") {
+        const years = [];
+        const byYear = {};
+        monthChoices.forEach((ym) => {
+          const y = ym.slice(0, 4);
+          if (!byYear[y]) {
+            byYear[y] = [];
+            years.push(y);
+          }
+          byYear[y].push(ym);
+        });
+        picker.innerHTML = years.map((y) =>
+          '<div class="period-group">' + escapeHtml(y) + '</div><div class="period-months">' +
+          byYear[y].map((ym) =>
+            '<button type="button" data-month="' + ym + '"' + (ym === monthSel.value ? ' class="on"' : "") + ">" +
+            escapeHtml(shortMonthName(ym)) + "</button>"
+          ).join("") +
+          "</div>"
+        ).join("");
+        return;
+      }
+      const ordered = weeksSorted.slice().reverse();
+      let html = "";
+      let lastGroup = "";
+      ordered.forEach((w) => {
+        const g = weekGroupMonth(w);
+        if (g !== lastGroup) {
+          html += '<div class="period-group">' + escapeHtml(monthLabel(g)) + "</div>";
+          lastGroup = g;
+        }
+        html += '<button type="button" class="period-week' + (w.weekOf === weekSel.value ? " on" : "") + '" data-week="' + w.weekOf + '">' +
+          escapeHtml(weekRangeLabel(w)) + "</button>";
+      });
+      picker.innerHTML = html;
+    }
+
+    function paint() {
+      const m = mode();
+      segWeek.classList.toggle("on", m === "week");
+      segMonth.classList.toggle("on", m === "month");
+      segWeek.setAttribute("aria-pressed", String(m === "week"));
+      segMonth.setAttribute("aria-pressed", String(m === "month"));
+      if (m === "week") {
+        const w = weeks.find((x) => x.weekOf === weekSel.value);
+        label.textContent = w ? weekRangeLabel(w) : weekSel.value;
+      } else {
+        label.textContent = monthLabel(monthSel.value || thisMonth);
+      }
+      const ids = m === "week" ? weeksSorted.map((w) => w.weekOf) : monthChoices;
+      const current = m === "week" ? weekSel.value : monthSel.value;
+      const idx = ids.indexOf(current);
+      prev.disabled = idx <= 0;
+      next.disabled = idx < 0 || idx >= ids.length - 1;
+      prev.setAttribute("aria-label", m === "week" ? "Previous week" : "Previous month");
+      next.setAttribute("aria-label", m === "week" ? "Next week" : "Next month");
+      if (!picker.hidden) renderPicker();
+    }
+
+    function applyWeek(weekOf) {
+      weekSel.value = weekOf;
+      monthSel.value = "";
+      closePicker();
+      onChange();
+      paint();
+    }
+
+    function applyMonth(ym) {
+      monthSel.value = ym;
+      weekSel.value = "";
+      closePicker();
+      onChange();
+      paint();
+    }
+
+    function step(delta) {
+      const m = mode();
+      const ids = m === "week" ? weeksSorted.map((w) => w.weekOf) : monthChoices;
+      const current = m === "week" ? weekSel.value : monthSel.value;
+      const idx = ids.indexOf(current);
+      const nextIdx = idx + delta;
+      if (idx < 0 || nextIdx < 0 || nextIdx >= ids.length) return;
+      if (m === "week") applyWeek(ids[nextIdx]);
+      else applyMonth(ids[nextIdx]);
+    }
+
+    segWeek.addEventListener("click", () => {
+      if (mode() === "week") return;
+      const ym = monthSel.value || thisMonth;
+      const inMonth = weeksSorted.filter((w) => weekGroupMonth(w) === ym);
+      const pick = inMonth.length ? inMonth[inMonth.length - 1].weekOf : (weeksSorted[weeksSorted.length - 1] || {}).weekOf;
+      if (pick) applyWeek(pick);
+    });
+    segMonth.addEventListener("click", () => {
+      if (mode() === "month") return;
+      const w = weeks.find((x) => x.weekOf === weekSel.value);
+      applyMonth(w ? w.range.end.slice(0, 7) : thisMonth);
+    });
+    prev.addEventListener("click", () => step(-1));
+    next.addEventListener("click", () => step(1));
+    label.addEventListener("click", (ev) => {
+      ev.stopPropagation();
+      const open = picker.hidden;
+      document.querySelectorAll(".period-picker").forEach((p) => { p.hidden = true; });
+      document.querySelectorAll(".period-label").forEach((b) => b.setAttribute("aria-expanded", "false"));
+      if (open) {
+        picker.hidden = false;
+        label.setAttribute("aria-expanded", "true");
+        renderPicker();
+      }
+    });
+    picker.addEventListener("click", (ev) => {
+      const btn = ev.target.closest("button");
+      if (!btn) return;
+      if (btn.dataset.week) applyWeek(btn.dataset.week);
+      else if (btn.dataset.month) applyMonth(btn.dataset.month);
+    });
+
+    return { paint: paint, closePicker: closePicker };
+  }
+
+
+
+  const topPeriod = bindPeriodControl($("top-period"), weekSelect, monthSelect, () => {
+    userChosePeriod = true;
+    fallbackNote = "";
+    renderTop();
+  });
+  const commsPeriod = bindPeriodControl($("comms-period"), commsWeek, commsMonth, () => {
+    renderComms();
+  });
+  topPeriod.paint();
+  commsPeriod.paint();
+  document.addEventListener("click", (ev) => {
+    document.querySelectorAll(".period-control").forEach((root) => {
+      if (!root.contains(ev.target)) {
+        const picker = root.querySelector(".period-picker");
+        const label = root.querySelector(".period-label");
+        if (picker) picker.hidden = true;
+        if (label) label.setAttribute("aria-expanded", "false");
+      }
+    });
+  });
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key !== "Escape") return;
+    topPeriod.closePicker();
+    commsPeriod.closePicker();
+  });
 
   // Deep-link panels via ?panel=
   const params = new URLSearchParams(location.search);
