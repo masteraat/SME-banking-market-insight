@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T17:10:00+08:00",
+    "generatedAt": "2026-12-30T18:00:00+08:00",
     "timezone": "Asia/Hong_Kong",
     "title": "SME Banking Market Insight — Hong Kong",
     "owner": "Aaron Tses / Business Banking",
@@ -120,6 +120,14 @@
         "title": "HKMA launches Project SAGE and Agentic Finance Expert Group",
         "reason": "Governance project and expert group for agentic finance, not a customer-facing conversational banking capability such as DBS Joy.",
         "sourceUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-4/"
+      },
+      {
+        "id": "2026-06-16-bochk-cbets",
+        "date": "2026-06-16",
+        "entity": "Bank of China (Hong Kong)",
+        "title": "Bank of China (Hong Kong) joins first batch of direct participants on the cross-border e-CNY transfer service",
+        "reason": "More about digital currency. Excluded by Aaron on 30 December 2026.",
+        "sourceUrl": "https://www.boc.cn/english/whatsnew/news/202606/t20260616_25679535.html"
       }
     ],
     "scopeRulesApplied": [
@@ -129,7 +137,12 @@
       "Pure branding promotions excluded from commercialisation, including New Year fireworks, Chinese New Year and establishment-anniversary celebrations.",
       "Ordinary SME financing launches, including government-guaranteed SME financing (SFGS) of the kind banks already offer, are excluded.",
       "Data & Applied insights includes HKMA CDI / CargoX and APIs used to leverage external data, and the SZ-HK / GD-MO cross-boundary data validation linkage.",
-      "Conversational banking includes agentic assistants such as DBS Joy. Governance projects and expert groups, such as HKMA Project SAGE, are not treated as conversational banking capabilities."
+      "Conversational banking includes agentic assistants such as DBS Joy. Governance projects and expert groups, such as HKMA Project SAGE, are not treated as conversational banking capabilities.",
+      "SME business multi-currency debit or card products are included, such as Dah Sing Bank's Business Multi-Currency Mastercard Debit Card (22 January 2026) and Currenxie's multi-currency Global Visa card (rolled out during November 2026).",
+      "Updates that are more about digital currency are excluded, such as Bank of China (Hong Kong) joining the cross-border e-CNY transfer service (16 June 2026).",
+      "Connected Banking includes AI-agent access to business accounts and accounting built on financial data, such as Airwallex AgentOS (14 July 2026) and Airwallex T:0 (8 September 2026), and embedded transaction banking for corporate and institutional clients, such as HSBC HSBCnio (26 October 2026), with the target customer stated.",
+      "A data pilot using external cargo or logistics data to assess SME trade finance, such as PAObank's Port Community System pilot (19 January 2026), is included under Data & Applied insights.",
+      "Where it is unclear whether a cross-border payment or collection service is for SME or personal customers, or there is doubt about inclusion, the item is held for Aaron's decision rather than added or excluded. Aaron decided on 30 December 2026 to include China CITIC Bank International's Payment Connect Southbound Merchant Receivables (23 September 2026) under Offshore Banking."
     ],
     "duplicateHandling": "The two 23 December 2026 Greater Bay Area data-platform write-ups were merged into one finding (2026-12-23-hkma-dvp-gba). DualEntry–Airwallex date corrected to 25 November 2026 from DualEntry's own blog (previously stored as 15 December)."
   },
@@ -176,7 +189,6 @@
       },
       "gaps": [
         "No confirmed Connected Banking announcements in this week.",
-        "No confirmed Offshore Banking announcements in this week.",
         "No confirmed Smart Branch capability that improves the in-branch customer experience in this week.",
         "No confirmed Conversational banking announcements in this week."
       ]
@@ -458,7 +470,10 @@
         "end": "2026-07-19"
       },
       "gaps": [
-        "No confirmed findings in this week."
+        "No confirmed Offshore Banking announcements in this week.",
+        "No confirmed Smart Branch capability that improves the in-branch customer experience in this week.",
+        "No confirmed Data & Applied insights announcements in this week.",
+        "No confirmed Conversational banking announcements in this week."
       ]
     },
     {
@@ -549,7 +564,10 @@
         "end": "2026-09-13"
       },
       "gaps": [
-        "No confirmed findings in this week."
+        "No confirmed Offshore Banking announcements in this week.",
+        "No confirmed Smart Branch capability that improves the in-branch customer experience in this week.",
+        "No confirmed Data & Applied insights announcements in this week.",
+        "No confirmed Conversational banking announcements in this week."
       ]
     },
     {
@@ -572,7 +590,6 @@
       },
       "gaps": [
         "No confirmed Connected Banking announcements in this week.",
-        "No confirmed Offshore Banking announcements in this week.",
         "No confirmed Smart Branch capability that improves the in-branch customer experience in this week.",
         "No confirmed Data & Applied insights announcements in this week."
       ]
@@ -632,7 +649,10 @@
         "end": "2026-11-01"
       },
       "gaps": [
-        "No confirmed findings in this week."
+        "No confirmed Offshore Banking announcements in this week.",
+        "No confirmed Smart Branch capability that improves the in-branch customer experience in this week.",
+        "No confirmed Data & Applied insights announcements in this week.",
+        "No confirmed Conversational banking announcements in this week."
       ]
     },
     {
@@ -763,7 +783,63 @@
         "The Data pillar aims to raise trade-finance availability for SMEs by integrating government cargo and trade data into bank credit assessment.",
         "The HKMA will take the roadmap forward through **pilot trials** with public and private partners."
       ],
-      "rankScore": 12
+      "rankScore": 16
+    },
+    {
+      "id": "2026-01-19-paobank-pcs-pilot",
+      "announcementDate": "2026-01-19",
+      "weekOf": "2026-01-19",
+      "entity": "Ping An Digital Bank (PAObank)",
+      "competitorType": "Virtual Bank",
+      "area": "Data & Applied insights",
+      "targetCustomer": "SMEs seeking trade finance; PAObank presents the pilot as a way to assess SME business conditions and credit.",
+      "title": "PAObank showcases Port Community System pilot using cargo and logistics data for SME trade finance",
+      "summary": "On 19 January 2026 PAO Bank Limited (PAObank) announced that it had showcased its Port Community System (PCS) pilot at the PCS Rollout Ceremony, where it shared its experience of using PCS cargo data for trade finance. PAObank adopted PCS data as a pilot case to explore whether it could replace traditional freight documentation.",
+      "keyPoint": "PCS connects logistics data across sea, land and air transport for cargo moving through Hong Kong. PAObank says the real-time import and export customs declaration and cargo data help banks understand SMEs' trade and capital flows, reducing credit costs and improving trade-finance efficiency. PAObank describes itself as the first digital bank to participate in the Commercial Data Interchange initiative.",
+      "customerMeaning": "SME traders may be assessed for trade finance using real-time cargo and customs data, with less reliance on fragmented port information and paper freight documents.",
+      "bankImplication": "External cargo and logistics data, such as PCS feeds, is a Data & Applied insights input for SME trade-finance assessment. Consider how PCS data could support credit assessment for trading SMEs.",
+      "sourceUrl": "https://www.pingandb.com/asset/pdf/PAObank_PCS_PR_EN.pdf?v=04688ff",
+      "sourceName": "PAObank press release",
+      "sourceQuality": "Official bank announcement",
+      "highlight": "PAObank piloted Port Community System cargo and logistics data to assess SMEs for trade finance.",
+      "keyPoints": [
+        "PAObank adopted **Port Community System (PCS)** data as a pilot case, exploring its potential to replace traditional freight documentation.",
+        "PCS provides **real-time import/export customs declaration and cargo data**, which PAObank says helps banks understand SMEs' trade and capital flows.",
+        "PAObank describes itself as the **first digital bank** to participate in the Commercial Data Interchange initiative.",
+        "PAObank was invited to the PCS Rollout Ceremony on 16 January 2026; the press release is dated 19 January 2026."
+      ],
+      "rankScore": 17
+    },
+    {
+      "id": "2026-01-22-dah-sing-328-multicurrency-card",
+      "announcementDate": "2026-01-22",
+      "weekOf": "2026-01-19",
+      "entity": "Dah Sing Bank",
+      "competitorType": "Local Bank",
+      "area": "Offshore Banking",
+      "targetCustomer": "SME customers of Dah Sing 328 Business Banking.",
+      "title": "Dah Sing upgrades 328 Business Banking and launches Business Multi-Currency Mastercard Debit Card for SMEs",
+      "summary": "On 22 January 2026 Dah Sing Bank announced an upgrade of its 328 Business Banking platform for SMEs and the launch of the Dah Sing Business Multi-Currency Mastercard Debit Card. The press release says the card would be launched on 26 January 2026.",
+      "keyPoint": "The card, developed with Mastercard, supports 11 major currencies and charges no foreign currency transaction fees on eligible merchant spending, with spending debited directly from 328 Business accounts. It pays an unlimited 0.6% cash rebate. SMEs can set withdrawal and spending limits and view expenses or download transaction records through the Debit Card Hub. The upgraded platform offers full online remote account opening, which the bank says can be completed in as little as two days.",
+      "customerMeaning": "SMEs can pay local and overseas merchants in 11 currencies from their business account without foreign currency transaction fees, and manage card spending and records online.",
+      "bankImplication": "A multi-currency business debit card with no foreign currency transaction fees is now part of a local bank's SME package. Compare Business Banking card and FX fee propositions for SMEs that spend across borders.",
+      "sourceUrl": "https://www.dahsing.com/pdf/marcom/pressrelease20260122e.pdf",
+      "sourceName": "Dah Sing Bank press release",
+      "sourceQuality": "Official bank announcement",
+      "additionalSources": [
+        {
+          "name": "Asian Banking & Finance",
+          "url": "https://asianbankingandfinance.net/financial-technology/exclusive/dah-sing-revamps-banking-platform-smes"
+        }
+      ],
+      "highlight": "Dah Sing launched an SME business multi-currency debit card covering 11 currencies with no foreign currency transaction fees.",
+      "keyPoints": [
+        "The **Dah Sing Business Multi-Currency Mastercard Debit Card** supports **11 major currencies**: HKD, USD, GBP, JPY, RMB, EUR, AUD, NZD, SGD, CAD and CHF.",
+        "It charges **no foreign currency transaction fees** on eligible online and physical merchant spending, and pays an unlimited **0.6% cash rebate**.",
+        "SMEs can set withdrawal and spending limits, and view expenses or download transaction records through the **Debit Card Hub** on 328 Business e-Banking or Mobile Banking.",
+        "The upgraded **328 Business Banking** offers full online remote account opening, which the bank says can be completed in as little as two days, alongside 20 SME-dedicated 328 Business Banking Centres."
+      ],
+      "rankScore": 14
     },
     {
       "id": "2026-03-02-hkma-shanghai-mou",
@@ -787,7 +863,7 @@
         "Trade-finance facilitation will be studied through cargo and trade data via **CDI and CargoX**.",
         "The aim is to help Shanghai connect to the international data ecosystem through Hong Kong."
       ],
-      "rankScore": 13
+      "rankScore": 18
     },
     {
       "id": "2026-05-06-airwallex-may",
@@ -811,7 +887,7 @@
         "The **Spend API** can export card expenses, reimbursements, vendors, purchase orders and bills.",
         "Existing native links already cover Xero, QuickBooks and NetSuite."
       ],
-      "rankScore": 10
+      "rankScore": 12
     },
     {
       "id": "2026-05-07-hkma-cargox-pilot",
@@ -838,6 +914,30 @@
       "rankScore": 4
     },
     {
+      "id": "2026-07-14-airwallex-agentos",
+      "announcementDate": "2026-07-14",
+      "weekOf": "2026-07-13",
+      "entity": "Airwallex",
+      "competitorType": "Fintech",
+      "area": "Connected Banking",
+      "targetCustomer": "Finance teams of business customers operating an Airwallex account.",
+      "title": "Airwallex July edition: AgentOS lets finance teams operate an Airwallex account through AI agents",
+      "summary": "On 14 July 2026 Airwallex published its July edition on the Airwallex Hong Kong site, introducing AgentOS, which lets finance teams operate their Airwallex account through their preferred AI agent. The consumer wallet Airi, featured in the same edition, is not included.",
+      "keyPoint": "Finance teams can use a preferred agent, such as Claude and Cursor, to operate their Airwallex account. The agent connects through the Airwallex CLI or MCP server, turning multi-step, multi-platform workflows into a single request. Pre-packaged Skills guide agents on common finance workflows.",
+      "customerMeaning": "Finance teams can run multi-step account workflows through an AI agent they already use, instead of working across several platforms.",
+      "bankImplication": "Business customers may expect to operate accounts through AI agents connected by CLI or MCP. Consider agent access, with permissions and controls, as part of Connected Banking.",
+      "sourceUrl": "https://www.airwallex.com/en-hk/blog/new-at-airwallex-july-edition-2026",
+      "sourceName": "Airwallex HK blog, July edition",
+      "sourceQuality": "Official fintech announcement",
+      "highlight": "Airwallex AgentOS lets finance teams operate a business account through AI agents connected by CLI or MCP.",
+      "keyPoints": [
+        "Finance teams can operate their Airwallex account through their preferred agent, such as **Claude and Cursor**.",
+        "The agent connects to Airwallex through the **Airwallex CLI or MCP server**.",
+        "AgentOS turns multi-step, multi-platform workflows into a **single request**, and pre-packaged **Skills** guide agents on common finance workflows."
+      ],
+      "rankScore": 11
+    },
+    {
       "id": "2026-07-27-scb-west-point-robot",
       "announcementDate": "2026-07-27",
       "weekOf": "2026-07-27",
@@ -859,7 +959,68 @@
         "Customers use a **one-time QR code** to a private room and open the box with their own key.",
         "The branch holds more than **1,600** safe deposit boxes."
       ],
-      "rankScore": 7
+      "rankScore": 9
+    },
+    {
+      "id": "2026-09-08-airwallex-t0",
+      "announcementDate": "2026-09-08",
+      "weekOf": "2026-09-07",
+      "entity": "Airwallex",
+      "competitorType": "Fintech",
+      "area": "Connected Banking",
+      "targetCustomer": "Businesses managing bookkeeping and accounting on their financial data; the edition does not name a specific segment.",
+      "title": "Airwallex September edition: T:0 AI-native accounting builds books from real-time financial data",
+      "summary": "On 8 September 2026 Airwallex published its September edition on the Airwallex Hong Kong site and said it had launched T:0, an AI-native accounting platform that turns real-time financial data into books.",
+      "keyPoint": "T:0 automates bookkeeping end-to-end, tailors accounting around the business profile, and builds custom reports from real-time financials. AI interprets the business while deterministic accounting rules govern the ledger. It categorises and reconciles transactions automatically and gives a live view of revenue, cash, burn and runway.",
+      "customerMeaning": "Businesses can have books built and reconciled from live financial data, with less manual bookkeeping.",
+      "bankImplication": "Accounting built directly on real-time financial data raises the Connected Banking benchmark beyond bank feeds into accounting software.",
+      "sourceUrl": "https://www.airwallex.com/en-hk/blog/new-at-airwallex-september-edition-2026",
+      "sourceName": "Airwallex HK blog, September edition",
+      "sourceQuality": "Official fintech announcement",
+      "highlight": "Airwallex launched T:0, an AI-native accounting tool that builds books from real-time financial data.",
+      "keyPoints": [
+        "**T:0** automates bookkeeping end-to-end and builds custom reports from **real-time financials**.",
+        "AI interprets the business while **deterministic accounting rules** govern the ledger.",
+        "It automatically categorises and reconciles transactions, and supports plain-language rule adjustments and automated book migration.",
+        "It gives a live view of revenue, cash, burn and runway."
+      ],
+      "rankScore": 13
+    },
+    {
+      "id": "2026-09-23-cncbi-payment-connect-merchant",
+      "announcementDate": "2026-09-23",
+      "weekOf": "2026-09-21",
+      "entity": "China CITIC Bank International",
+      "competitorType": "Chinese Bank",
+      "area": "Offshore Banking",
+      "targetCustomer": "Eligible SME merchants, institutions and groups in Hong Kong. The payers are individuals in mainland China.",
+      "title": "China CITIC Bank International extends Payment Connect to southbound merchant receivables for SME merchants",
+      "summary": "On 23 September 2026 China CITIC Bank International (CNCBI) announced that, with effect from that day, it had extended its Payment Connect service from personal remittance to southbound merchant receivables. Eligible SME merchants, institutions and groups can receive real-time payments from individuals in mainland China, using their CNCBI business account number.",
+      "keyPoint": "Eligible SME merchants, institutions and groups can receive real-time payments from individuals in mainland China, using their CNCBI business account number. Eligible merchants can give their CNCBI receiving account details to mainland customers, who pay from their existing mainland bank accounts, with funds credited in real time. CNCBI does not charge any fees for receiving payments via Payment Connect. CNCBI says the service currently covers SMEs, institutions and groups in sectors such as healthcare and education.",
+      "customerMeaning": "SME merchants, institutions and groups in Hong Kong can collect real-time payments from individual customers in mainland China into their CNCBI business account, with no fee charged by CNCBI, and receive an SMS and email alert when a payment arrives.",
+      "bankImplication": "Payment Connect is being extended from personal remittances to merchant collections for SMEs. Consider a southbound merchant receivables capability so SME merchants can collect from mainland individual customers in real time.",
+      "sourceUrl": "https://www.cncbinternational.com/_document/about-us/media-center/2026-09-23/en/p260923.pdf",
+      "sourceName": "China CITIC Bank International media release (English)",
+      "sourceQuality": "Official bank announcement",
+      "additionalSources": [
+        {
+          "name": "China CITIC Bank International, Payment Connect Southbound Merchant Receivables Service (SME page)",
+          "url": "https://www.cncbinternational.com/sme/treasury-services/collection/en/index.html"
+        },
+        {
+          "name": "China CITIC Bank International media release (Chinese)",
+          "url": "https://www.cncbinternational.com/_document/about-us/media-center/2026-09-23/sc/p260923.pdf"
+        }
+      ],
+      "highlight": "Eligible SME merchants, institutions and groups can receive real-time payments from individuals in mainland China, using their CNCBI business account number.",
+      "keyPoints": [
+        "**Eligible SME merchants, institutions and groups can receive real-time payments from individuals in mainland China, using their CNCBI business account number.**",
+        "CNCBI extended **Payment Connect** from personal remittance to **southbound merchant receivables**, effective 23 September 2026.",
+        "Eligible merchants can provide their CNCBI receiving account information to mainland customers, who pay from their existing mainland bank accounts, with funds **credited in real time**.",
+        "CNCBI does not charge **any fees** for receiving payments via Payment Connect, and merchants receive instant SMS and email alerts.",
+        "CNCBI says the service currently covers **SMEs, institutions and groups** in sectors such as healthcare and education."
+      ],
+      "rankScore": 8
     },
     {
       "id": "2026-09-25-dbs-joy-agentic",
@@ -907,7 +1068,7 @@
         "The pilot has supported **ten trade finance loans** amounting to **HK$180 million**.",
         "An MoU with the **PAA Digital Trade Alliance** targets ASEAN trade-data connectivity."
       ],
-      "rankScore": 8
+      "rankScore": 10
     },
     {
       "id": "2026-10-05-hsbc-cdi-cargo",
@@ -934,6 +1095,31 @@
       "rankScore": 2
     },
     {
+      "id": "2026-10-26-hsbc-hsbcnio",
+      "announcementDate": "2026-10-26",
+      "weekOf": "2026-10-26",
+      "entity": "HSBC Hong Kong",
+      "competitorType": "International Bank",
+      "area": "Connected Banking",
+      "targetCustomer": "Corporate and institutional clients, as described by HSBC; this is above classic SME.",
+      "title": "HSBC launches HSBCnio, bringing transaction banking into client channels, workflows and APIs",
+      "summary": "On 26 October 2026 HSBC announced HSBCnio, a digital, AI-enabled solution that brings its banking services and data into the channels, platforms and workflows where clients run their businesses. HSBC describes the target as its corporate and institutional clients.",
+      "keyPoint": "Clients can use HSBCnio on web and mobile with their existing HSBCnet login and permissions, or connect internal systems directly through API. Clients' own AI tools can access authorised bank account and transaction information on a read-only basis through HSBC's Model Context Protocol. HSBC plans to add further capabilities, including Ask HSBC.",
+      "customerMeaning": "Corporate and institutional clients can see cash positions, arrange trade loans and FX, and let their own authorised AI tools query banking data within their existing workflows.",
+      "bankImplication": "Embedded transaction banking through APIs and AI-tool access via MCP is a Connected Banking benchmark set by an international bank, initially for corporate and institutional clients. Assess whether a similar embedded model should extend to SME clients.",
+      "sourceUrl": "https://www.about.hsbc.com.hk/news-and-media/hsbc-launches-new-ai-enabled-solution-to-transform-transaction-banking",
+      "sourceName": "HSBC Hong Kong newsroom",
+      "sourceQuality": "Official bank announcement",
+      "highlight": "HSBCnio puts HSBC banking services and data into client channels, workflows and APIs, with read-only MCP access for clients' own AI tools.",
+      "keyPoints": [
+        "HSBCnio brings HSBC's banking services and data into clients' **channels, platforms and workflows**.",
+        "Clients can use web and mobile with their existing **HSBCnet** login, or connect internal systems directly through **API**, supported by API documentation, SDKs and a sandbox.",
+        "Clients' own AI tools can access authorised account and transaction information on a **read-only** basis through HSBC's **Model Context Protocol**.",
+        "HSBC describes the target as **corporate and institutional clients**, which is above classic SME."
+      ],
+      "rankScore": 6
+    },
+    {
       "id": "2026-11-02-xtransfer-bochk",
       "announcementDate": "2026-11-02",
       "weekOf": "2026-11-02",
@@ -955,7 +1141,38 @@
         "XTransfer says it is the **first corporate partner** of BOCHK under this model.",
         "The package leans on BOCHK’s RMB clearing role and XTransfer’s B2B settlement network."
       ],
-      "rankScore": 11
+      "rankScore": 15
+    },
+    {
+      "id": "2026-11-03-currenxie-global-visa-card",
+      "announcementDate": "2026-11-03",
+      "weekOf": "2026-11-02",
+      "entity": "Currenxie",
+      "competitorType": "Fintech",
+      "area": "Offshore Banking",
+      "targetCustomer": "Business cardholders and account admins using a Currenxie Global Account; Currenxie describes the card as developed for modern businesses.",
+      "title": "Currenxie rolls out multi-currency Global Visa card spending from 10 currencies",
+      "summary": "Currenxie's help article \"What is the Currenxie Global Visa Card?\" shows an updated date of 3 November 2026 and describes a card for businesses that spends directly in 10 currencies. A migration article updated on 2 December 2026 says the upgrade to the new multi-currency Global Visa card was rolled out during November 2026. No single announcement day is given.",
+      "keyPoint": "The card spends directly in 10 currencies using funds from the Currenxie Global Account: AUD, CAD, CHF, EUR, GBP, HKD, JPY, NZD, SGD and USD. Currenxie says cardholders do not pay FX fees and that it waives cross-border transaction fees. If funds in the transaction currency are insufficient, the amount is converted from Hong Kong Dollars. Existing virtual and physical cards were upgraded, which changed the card number, expiry date and CVV.",
+      "customerMeaning": "Business cardholders can spend from balances in 10 currencies without FX or cross-border transaction fees when they hold enough in the transaction currency.",
+      "bankImplication": "Multi-currency business cards with no FX or cross-border fees are part of the Offshore Banking offer that SMEs can compare. Review card FX fee propositions for business customers.",
+      "sourceUrl": "https://help.currenxie.com/hc/en-us/articles/63427160288537-Migration-to-multi-currency-Global-Visa-Card",
+      "sourceName": "Currenxie help centre, migration to multi-currency Global Visa Card (updated 2 December 2026)",
+      "sourceQuality": "Official fintech help centre",
+      "additionalSources": [
+        {
+          "name": "Currenxie help centre, What is the Currenxie Global Visa Card? (updated 3 November 2026)",
+          "url": "https://help.currenxie.com/hc/en-us/articles/63913198086041-What-is-the-Currenxie-Global-Visa-Card"
+        }
+      ],
+      "highlight": "Currenxie rolled out a multi-currency Global Visa card for businesses during November 2026, spending from 10 currencies with 0% FX and cross-border fees.",
+      "keyPoints": [
+        "The upgrade to the new multi-currency Global Visa card was rolled out **during November 2026**; no single rollout day is stated.",
+        "Cardholders can settle transactions directly from **10 currencies**: HKD, USD, EUR, GBP, CHF, AUD, NZD, CAD, JPY and SGD.",
+        "Currenxie states **0% FX or cross-border transaction fees**; if funds in the transaction currency are insufficient, the amount is converted from Hong Kong Dollars.",
+        "Dated by the product help article's updated date of **3 November 2026**; the migration article was updated on 2 December 2026."
+      ],
+      "rankScore": 19
     },
     {
       "id": "2026-11-25-dualentry-airwallex",
@@ -1003,7 +1220,7 @@
         "High-risk SME and NGO systems can receive a **free one-off AI security scan**.",
         "The announcement does not name ERP or accounting-software integrations."
       ],
-      "rankScore": 14
+      "rankScore": 20
     },
     {
       "id": "2026-12-07-hkma-rmb-liquidity",
@@ -1027,7 +1244,7 @@
         "Tenders were scheduled to begin from **23 December 2026**.",
         "Stronger offshore RMB plumbing supports CNH products used by corporate and SME customers."
       ],
-      "rankScore": 15
+      "rankScore": 21
     },
     {
       "id": "2026-12-11-bea-fintech-onebiz",
@@ -1051,7 +1268,7 @@
         "It was introduced at **BEA Fintech Day 2026** in Qianhai.",
         "The target segment is **Mainland SMEs** going overseas."
       ],
-      "rankScore": 6
+      "rankScore": 7
     },
     {
       "id": "2026-12-14-airwallex-december",
@@ -1075,7 +1292,7 @@
         "**LocalPayment rails** added across 11 Latin American markets.",
         "Spend budgets show planned and actual spend across entities and currencies **in real time**."
       ],
-      "rankScore": 16
+      "rankScore": 22
     },
     {
       "id": "2026-12-23-hkma-dvp-gba",
@@ -1124,7 +1341,7 @@
         "Direct links let ERP software send payments, check balances and reconcile without online banking.",
         "The report says hackers altered corporate software to send **unauthorised transfers**."
       ],
-      "rankScore": 17
+      "rankScore": 23
     }
   ],
   "topMoves": [
@@ -1199,6 +1416,16 @@
             "date": "2026-05-06"
           },
           {
+            "name": "July product release blog on the Airwallex Hong Kong site",
+            "url": "https://www.airwallex.com/en-hk/blog/new-at-airwallex-july-edition-2026",
+            "date": "2026-07-14"
+          },
+          {
+            "name": "September product release blog on the Airwallex Hong Kong site",
+            "url": "https://www.airwallex.com/en-hk/blog/new-at-airwallex-september-edition-2026",
+            "date": "2026-09-08"
+          },
+          {
             "name": "December product release blog on the Airwallex Hong Kong site",
             "url": "https://www.airwallex.com/en-hk/blog/new-at-airwallex-december-edition-2026",
             "date": "2026-12-14"
@@ -1243,10 +1470,16 @@
             "name": "HSBC Hong Kong newsroom CDI cargo-data partnership release",
             "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-expands-data-partnerships-through-cdi-to-support-hong-kong-smes-expanding-overseas",
             "date": "2026-10-05"
+          },
+          {
+            "name": "HSBC Hong Kong newsroom HSBCnio launch release",
+            "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-launches-new-ai-enabled-solution-to-transform-transaction-banking",
+            "date": "2026-10-26"
           }
         ],
         "areas": [
-          "Data & Applied insights"
+          "Data & Applied insights",
+          "Connected Banking"
         ],
         "rankScore": 3
       },
@@ -1297,6 +1530,43 @@
           "Smart Branch"
         ],
         "rankScore": 6
+      },
+      {
+        "entity": "Dah Sing Bank",
+        "competitorType": "Local Bank",
+        "estimateLevel": "Light to moderate (estimate)",
+        "channels": [
+          {
+            "name": "Dah Sing Bank press release on the 328 Business Banking upgrade and Business Multi-Currency Mastercard Debit Card",
+            "url": "https://www.dahsing.com/pdf/marcom/pressrelease20260122e.pdf",
+            "date": "2026-01-22"
+          },
+          {
+            "name": "Asian Banking & Finance exclusive interview on the 328 Business Banking revamp",
+            "url": "https://asianbankingandfinance.net/financial-technology/exclusive/dah-sing-revamps-banking-platform-smes",
+            "date": "2026-03-09"
+          }
+        ],
+        "areas": [
+          "Offshore Banking"
+        ],
+        "rankScore": 7
+      },
+      {
+        "entity": "Ping An Digital Bank (PAObank)",
+        "competitorType": "Virtual Bank",
+        "estimateLevel": "Light (estimate)",
+        "channels": [
+          {
+            "name": "PAObank press release on its Port Community System pilot",
+            "url": "https://www.pingandb.com/asset/pdf/PAObank_PCS_PR_EN.pdf?v=04688ff",
+            "date": "2026-01-19"
+          }
+        ],
+        "areas": [
+          "Data & Applied insights"
+        ],
+        "rankScore": 8
       }
     ],
     "customerFeedback": [],
@@ -1318,14 +1588,14 @@
   "topMovesSummary": {
     "title": "What the top moves have in common",
     "points": [
-      "Across 2026, Data & Applied insights is dominated by CDI / CargoX: the January roadmap, May pilot with 21 banks, October Solution Day and HSBC’s cargo-data partnerships, then the December Greater Bay Area validation linkage.",
-      "Connected Banking is being defined by ERP sync (Airwallex Spend API / DualEntry) and by the security risk of ERP links that send payments to banks.",
+      "Across 2026, Data & Applied insights is dominated by CDI / CargoX: the January roadmap, May pilot with 21 banks, October Solution Day and HSBC's cargo-data partnerships, then the December Greater Bay Area validation linkage. PAObank's January Port Community System pilot also uses cargo data for SME trade finance.",
+      "Connected Banking is being defined by ERP and accounting sync (Airwallex Spend API / DualEntry, Airwallex T:0), by AI-agent and embedded access (Airwallex AgentOS, HSBC HSBCnio), and by the security risk of ERP links that send payments to banks.",
       "Conversational banking moved from product (DBS Joy agentic) to policy (HKMA Project SAGE)."
     ]
   },
   "periodSummaries": {
     "week:2026-01-19": [
-      "The week’s only confirmed move is the HKMA **Project CargoX Recommendation Report**, setting a CDI data roadmap for SME trade finance."
+      "Three moves this week: the HKMA **Project CargoX Recommendation Report** and PAObank's **Port Community System pilot** both use cargo data for SME trade finance, and Dah Sing launched its **Business Multi-Currency Mastercard Debit Card** for SMEs."
     ],
     "week:2026-03-02": [
       "The week’s only confirmed move is the **Shanghai–Hong Kong MoU** on digitised cargo trade and finance linked to CDI and CargoX."
@@ -1337,13 +1607,13 @@
       "The week’s only confirmed move is Shanghai Commercial Bank’s **robotic safe-deposit** upgrade at West Point Branch."
     ],
     "week:2026-09-21": [
-      "The week’s only confirmed move is **DBS Joy agentic AI** for corporate and SME customers on DBS IDEAL."
+      "Two moves this week: China CITIC Bank International extended **Payment Connect** to southbound merchant receivables for SME merchants, and **DBS Joy agentic AI** launched for corporate and SME customers on DBS IDEAL."
     ],
     "week:2026-10-05": [
       "Both moves advance **CDI / CargoX trade data**: the HKMA Solution Day results and HSBC’s expanded CDI cargo and Qichacha partnerships."
     ],
     "week:2026-11-02": [
-      "Two moves land on the same day: **HKMA Project SAGE** for agentic finance governance, and the **XTransfer–BOCHK** cross-border collections partnership."
+      "Moves this week cover **cross-border collections** (the XTransfer–BOCHK partnership) and **multi-currency business cards** (Currenxie's Global Visa card, dated by its help article update), alongside **HKMA Project SAGE** for agentic finance governance."
     ],
     "week:2026-11-23": [
       "The week’s only confirmed move is the **DualEntry–Airwallex** native multi-currency accounting integration."
@@ -1361,7 +1631,7 @@
       "The Greater Bay Area data-platform linkage and the reported Kingdee and Yonyou attacks do not share a meaningful common theme."
     ],
     "month:2026-01": [
-      "January’s confirmed move is the HKMA **CargoX Recommendation Report** for CDI-powered SME trade finance."
+      "January pairs **cargo-data trade finance** (the HKMA CargoX Recommendation Report and PAObank's Port Community System pilot) with Dah Sing's **SME multi-currency business debit card**."
     ],
     "month:2026-03": [
       "March’s confirmed move is the **Shanghai–Hong Kong MoU** tying digitised cargo trade to CDI and CargoX."
@@ -1370,24 +1640,34 @@
       "May pairs **Airwallex ERP/Spend connectivity** with the HKMA **CargoX Pilot** across 21 banks."
     ],
     "month:2026-07": [
-      "July’s confirmed move is Shanghai Commercial Bank’s **in-branch robotic safe deposit** service."
+      "July combines Airwallex **AgentOS** for operating accounts through AI agents with Shanghai Commercial Bank's **in-branch robotic safe deposit** service."
     ],
     "month:2026-09": [
-      "September’s confirmed move is **DBS Joy agentic AI** for corporates and SMEs."
+      "September combines Airwallex **T:0** AI-native accounting, China CITIC Bank International's **Payment Connect southbound merchant receivables** for SME merchants, and **DBS Joy agentic AI** for corporates and SMEs."
     ],
     "month:2026-10": [
-      "October is a **CDI / CargoX** month: HKMA Solution Day results and HSBC’s expanded data partnerships."
+      "October combines **CDI / CargoX** data moves (HKMA Solution Day results and HSBC's expanded data partnerships) with HSBC **HSBCnio** embedded transaction banking for corporate and institutional clients."
     ],
     "month:2026-11": [
-      "November spans **agentic finance policy** (Project SAGE), **offshore trade payments** (XTransfer–BOCHK), **ERP sync** (DualEntry–Airwallex) and **cybersecurity** measures for SMEs."
+      "November spans **agentic finance policy** (Project SAGE), **offshore trade payments** (XTransfer–BOCHK), a **multi-currency business card** (Currenxie), **ERP sync** (DualEntry–Airwallex) and **cybersecurity** measures for SMEs."
     ],
     "month:2026-12": [
       "December combines **cross-border SME banking** (OneBiz, CNH liquidity, LATAM rails, GBA validation) with **ERP-link security** risk."
     ],
     "all": [
-      "Across 2026, **CDI / CargoX** and the Greater Bay Area validation linkage dominate Data & Applied insights.",
-      "Connected Banking is defined by **ERP sync** and the **security of ERP payment links**.",
+      "Across 2026, **CDI / CargoX** and the Greater Bay Area validation linkage dominate Data & Applied insights, joined by PAObank's Port Community System pilot.",
+      "Connected Banking is defined by **ERP and accounting sync**, **AI-agent and embedded access** (Airwallex AgentOS, HSBC HSBCnio), and the **security of ERP payment links**.",
+      "Offshore Banking includes **multi-currency business cards** with no FX transaction fees from Dah Sing and Currenxie, alongside cross-border payment and collection propositions, including China CITIC Bank International's Payment Connect southbound merchant receivables.",
       "Conversational banking moved from **DBS Joy agentic** product delivery to **HKMA Project SAGE** governance."
+    ],
+    "week:2026-07-13": [
+      "The week's only confirmed move is Airwallex **AgentOS**, which lets finance teams operate an Airwallex account through AI agents."
+    ],
+    "week:2026-09-07": [
+      "The week's only confirmed move is Airwallex **T:0**, an AI-native accounting tool that builds books from real-time financial data."
+    ],
+    "week:2026-10-26": [
+      "The week's only confirmed move is HSBC **HSBCnio**, which brings transaction banking into corporate and institutional clients' channels, workflows and APIs."
     ]
   }
 }
