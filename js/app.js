@@ -1463,11 +1463,8 @@ window.__SME_INSIGHT_DATA__ = {
   fillSelect($("f-area"), areas);
   fillSelect($("f-type"), types);
   fillSelect($("f-entity"), entities);
-  fillSelect($("f-month"), months);
   // top-month filled below with month names such as Dec 2026
 
-  $("f-start").value = meta.coverageStart;
-  $("f-end").value = meta.coverageEnd;
 
   function inQuarter(dateStr, q) {
     if (!q) return true;
@@ -1532,21 +1529,20 @@ window.__SME_INSIGHT_DATA__ = {
     const area = $("f-area").value;
     const type = $("f-type").value;
     const entity = $("f-entity").value;
-    const start = $("f-start").value || "1900-01-01";
-    const end = $("f-end").value || "2999-12-31";
-    const month = $("f-month").value;
-    const quarter = $("f-quarter").value;
-    const year = $("f-year").value;
+    const week = $("findings-week").value;
+    const month = $("findings-month").value;
+    const quarter = $("findings-quarter").value;
+    const year = $("findings-year").value;
 
     return findings
       .filter((f) => {
         if (area && f.area !== area) return false;
         if (type && f.competitorType !== type) return false;
         if (entity && f.entity !== entity) return false;
-        if (f.announcementDate < start || f.announcementDate > end) return false;
+        if (week && f.weekOf !== week) return false;
         if (month && !f.announcementDate.startsWith(month)) return false;
         if (year && !f.announcementDate.startsWith(year)) return false;
-        if (!inQuarter(f.announcementDate, quarter)) return false;
+        if (quarter && !inQuarter(f.announcementDate, quarter)) return false;
         if (terms.length) {
           const haystack = findingText(f);
           if (!terms.every((term) => haystack.includes(term))) return false;
@@ -1564,7 +1560,7 @@ window.__SME_INSIGHT_DATA__ = {
       : '<div class="empty">No confirmed findings for these filters. Gaps are intentional — nothing was invented.</div>';
   }
 
-  ["f-area", "f-type", "f-entity", "f-start", "f-end", "f-month", "f-quarter", "f-year"].forEach((id) => {
+  ["f-area", "f-type", "f-entity"].forEach((id) => {
     $(id).addEventListener("change", renderFindings);
   });
   $("f-keyword").addEventListener("input", renderFindings);
@@ -1832,9 +1828,13 @@ window.__SME_INSIGHT_DATA__ = {
   function renderTop() {
     const week = weekSelect.value;
     const month = monthSelect.value;
+    const quarter = $("top-quarter").value;
+    const year = $("top-year").value;
     let items = findings.slice();
     if (week) items = items.filter((f) => f.weekOf === week);
     else if (month) items = items.filter((f) => f.announcementDate.startsWith(month));
+    else if (quarter) items = items.filter((f) => inQuarter(f.announcementDate, quarter));
+    else if (year) items = items.filter((f) => f.announcementDate.startsWith(year));
     const chosen = selectedAreas("top-areas");
     items = items.filter((f) => chosen.includes(f.area));
     // Re-rank within the current area + period selection; show top 5 only
@@ -1859,7 +1859,11 @@ window.__SME_INSIGHT_DATA__ = {
 
     const periodLabel = week
       ? escapeHtml(weekMeta ? weekMeta.label : week)
-      : escapeHtml(monthLabel(month));
+      : quarter
+        ? escapeHtml(quarterLabel(quarter))
+        : year
+          ? escapeHtml(year)
+          : escapeHtml(monthLabel(month));
 
     const heading =
       '<p class="muted">Showing: <strong>' + periodLabel +
@@ -1924,6 +1928,8 @@ window.__SME_INSIGHT_DATA__ = {
     '<div class="period-seg" role="group" aria-label="Period type">' +
     '<button type="button" data-mode="week">Week</button>' +
     '<button type="button" data-mode="month">Month</button>' +
+    '<button type="button" data-mode="quarter">Quarter</button>' +
+    '<button type="button" data-mode="year">Year</button>' +
     "</div>" +
     '<div class="period-nav">' +
     '<button type="button" class="period-prev" aria-label="Previous period">‹</button>' +
@@ -1933,6 +1939,8 @@ window.__SME_INSIGHT_DATA__ = {
     '<div class="period-picker" hidden></div>' +
     '<select id="comms-week" hidden></select>' +
     '<select id="comms-month" hidden></select>' +
+    '<select id="comms-quarter" hidden></select>' +
+    '<select id="comms-year" hidden></select>' +
     "</div>" +
     '<div class="area-picks" id="comms-areas" aria-label="Areas"></div></div>' +
     '<h3 style="margin:8px 0">Estimated marketing intensity</h3>' +
@@ -1955,7 +1963,7 @@ window.__SME_INSIGHT_DATA__ = {
   commsWeek.value = weekSelect.value;
   commsMonth.value = monthSelect.value;
 
-  function channelInPeriod(ch, week, month) {
+  function channelInPeriod(ch, week, month, quarter, year) {
     const date = typeof ch === "string" ? "" : ch.date;
     if (!date) return false;
     if (week) {
@@ -1964,6 +1972,8 @@ window.__SME_INSIGHT_DATA__ = {
       return date >= metaW.range.start && date <= metaW.range.end;
     }
     if (month) return date.startsWith(month);
+    if (quarter) return inQuarter(date, quarter);
+    if (year) return date.startsWith(year);
     return true;
   }
 
@@ -1971,9 +1981,11 @@ window.__SME_INSIGHT_DATA__ = {
     const chosen = selectedAreas("comms-areas");
     const week = commsWeek.value;
     const month = commsMonth.value;
+    const quarter = $("comms-quarter").value;
+    const year = $("comms-year").value;
     const rows = commercialisation.competitors
       .map((c) => {
-        const channels = (c.channels || []).filter((ch) => channelInPeriod(ch, week, month));
+        const channels = (c.channels || []).filter((ch) => channelInPeriod(ch, week, month, quarter, year));
         return Object.assign({}, c, { channels });
       })
       .filter((c) => c.channels.length && (c.areas || []).some((a) => chosen.includes(a)))
@@ -2046,16 +2058,70 @@ window.__SME_INSIGHT_DATA__ = {
     return Object.keys(counts).sort((a, b) => counts[b] - counts[a] || b.localeCompare(a))[0];
   }
 
-  function bindPeriodControl(root, weekSel, monthSel, onChange) {
-    const segWeek = root.querySelector('[data-mode="week"]');
-    const segMonth = root.querySelector('[data-mode="month"]');
+  function quarterLabel(q) {
+    const parts = String(q || "").split("-");
+    return parts.length === 2 ? parts[1] + " " + parts[0] : q;
+  }
+
+  function quarterOfDate(iso) {
+    const m = Number(iso.slice(5, 7));
+    return iso.slice(0, 4) + "-Q" + Math.ceil(m / 3);
+  }
+
+  function fillPeriodOptions(sel, values) {
+    if (!sel) return;
+    const blank = document.createElement("option");
+    blank.value = "";
+    blank.textContent = "";
+    sel.appendChild(blank);
+    values.forEach((v) => {
+      const o = document.createElement("option");
+      o.value = v;
+      o.textContent = v;
+      sel.appendChild(o);
+    });
+  }
+
+  const quarterChoices = [];
+  const yearChoices = [];
+  monthChoices.forEach((ym) => {
+    const q = quarterOfDate(ym + "-01");
+    if (!quarterChoices.includes(q)) quarterChoices.push(q);
+    const y = ym.slice(0, 4);
+    if (!yearChoices.includes(y)) yearChoices.push(y);
+  });
+
+  ["top-quarter", "comms-quarter", "findings-quarter"].forEach((id) => fillPeriodOptions($(id), quarterChoices));
+  ["top-year", "comms-year", "findings-year"].forEach((id) => fillPeriodOptions($(id), yearChoices));
+
+  function bindPeriodControl(root, sels, onChange) {
+    const weekSel = sels.week;
+    const monthSel = sels.month;
+    const quarterSel = sels.quarter;
+    const yearSel = sels.year;
+    const seg = {
+      week: root.querySelector('[data-mode="week"]'),
+      month: root.querySelector('[data-mode="month"]'),
+      quarter: root.querySelector('[data-mode="quarter"]'),
+      year: root.querySelector('[data-mode="year"]'),
+    };
     const prev = root.querySelector(".period-prev");
     const next = root.querySelector(".period-next");
     const label = root.querySelector(".period-label");
     const picker = root.querySelector(".period-picker");
 
     function mode() {
-      return weekSel.value ? "week" : "month";
+      if (weekSel.value) return "week";
+      if (quarterSel.value) return "quarter";
+      if (yearSel.value) return "year";
+      return "month";
+    }
+
+    function clearAll() {
+      weekSel.value = "";
+      monthSel.value = "";
+      quarterSel.value = "";
+      yearSel.value = "";
     }
 
     function closePicker() {
@@ -2063,8 +2129,26 @@ window.__SME_INSIGHT_DATA__ = {
       label.setAttribute("aria-expanded", "false");
     }
 
+    function anchorDate() {
+      const m = mode();
+      if (m === "week") {
+        const w = weeks.find((x) => x.weekOf === weekSel.value);
+        return w ? w.range.end : weekSel.value;
+      }
+      if (m === "month") return (monthSel.value || thisMonth) + "-01";
+      if (m === "quarter") {
+        const [y, q] = (quarterSel.value || quarterOfDate(thisMonth + "-01")).split("-Q");
+        const month = String((Number(q) - 1) * 3 + 1).padStart(2, "0");
+        return y + "-" + month + "-01";
+      }
+      const y = yearSel.value || thisMonth.slice(0, 4);
+      if (meta.coverageEnd.slice(0, 4) === y) return meta.coverageEnd;
+      return y + "-12-31";
+    }
+
     function renderPicker() {
-      if (mode() === "month") {
+      const m = mode();
+      if (m === "month") {
         const years = [];
         const byYear = {};
         monthChoices.forEach((ym) => {
@@ -2085,6 +2169,34 @@ window.__SME_INSIGHT_DATA__ = {
         ).join("");
         return;
       }
+      if (m === "quarter") {
+        const years = [];
+        const byYear = {};
+        quarterChoices.forEach((q) => {
+          const y = q.slice(0, 4);
+          if (!byYear[y]) {
+            byYear[y] = [];
+            years.push(y);
+          }
+          byYear[y].push(q);
+        });
+        picker.innerHTML = years.map((y) =>
+          '<div class="period-group">' + escapeHtml(y) + '</div><div class="period-months">' +
+          byYear[y].map((q) =>
+            '<button type="button" data-quarter="' + q + '"' + (q === quarterSel.value ? ' class="on"' : "") + ">" +
+            escapeHtml(q.split("-")[1]) + "</button>"
+          ).join("") +
+          "</div>"
+        ).join("");
+        return;
+      }
+      if (m === "year") {
+        picker.innerHTML = '<div class="period-months">' + yearChoices.map((y) =>
+          '<button type="button" data-year="' + y + '"' + (y === yearSel.value ? ' class="on"' : "") + ">" +
+          escapeHtml(y) + "</button>"
+        ).join("") + "</div>";
+        return;
+      }
       const ordered = weeksSorted.slice().reverse();
       let html = "";
       let lastGroup = "";
@@ -2100,66 +2212,114 @@ window.__SME_INSIGHT_DATA__ = {
       picker.innerHTML = html;
     }
 
+    function idsFor(m) {
+      if (m === "week") return weeksSorted.map((w) => w.weekOf);
+      if (m === "quarter") return quarterChoices;
+      if (m === "year") return yearChoices;
+      return monthChoices;
+    }
+
+    function currentFor(m) {
+      if (m === "week") return weekSel.value;
+      if (m === "quarter") return quarterSel.value;
+      if (m === "year") return yearSel.value;
+      return monthSel.value;
+    }
+
     function paint() {
       const m = mode();
-      segWeek.classList.toggle("on", m === "week");
-      segMonth.classList.toggle("on", m === "month");
-      segWeek.setAttribute("aria-pressed", String(m === "week"));
-      segMonth.setAttribute("aria-pressed", String(m === "month"));
+      Object.keys(seg).forEach((key) => {
+        seg[key].classList.toggle("on", m === key);
+        seg[key].setAttribute("aria-pressed", String(m === key));
+      });
       if (m === "week") {
         const w = weeks.find((x) => x.weekOf === weekSel.value);
         label.textContent = w ? weekRangeLabel(w) : weekSel.value;
+      } else if (m === "quarter") {
+        label.textContent = quarterLabel(quarterSel.value);
+      } else if (m === "year") {
+        label.textContent = yearSel.value;
       } else {
         label.textContent = monthLabel(monthSel.value || thisMonth);
       }
-      const ids = m === "week" ? weeksSorted.map((w) => w.weekOf) : monthChoices;
-      const current = m === "week" ? weekSel.value : monthSel.value;
-      const idx = ids.indexOf(current);
+      const ids = idsFor(m);
+      const idx = ids.indexOf(currentFor(m));
       prev.disabled = idx <= 0;
       next.disabled = idx < 0 || idx >= ids.length - 1;
-      prev.setAttribute("aria-label", m === "week" ? "Previous week" : "Previous month");
-      next.setAttribute("aria-label", m === "week" ? "Next week" : "Next month");
+      const noun = m === "week" ? "week" : m === "quarter" ? "quarter" : m === "year" ? "year" : "month";
+      prev.setAttribute("aria-label", "Previous " + noun);
+      next.setAttribute("aria-label", "Next " + noun);
       if (!picker.hidden) renderPicker();
     }
 
-    function applyWeek(weekOf) {
-      weekSel.value = weekOf;
-      monthSel.value = "";
+    function apply(kind, value) {
+      clearAll();
+      if (kind === "week") weekSel.value = value;
+      if (kind === "month") monthSel.value = value;
+      if (kind === "quarter") quarterSel.value = value;
+      if (kind === "year") yearSel.value = value;
       closePicker();
       onChange();
       paint();
     }
 
-    function applyMonth(ym) {
-      monthSel.value = ym;
-      weekSel.value = "";
-      closePicker();
-      onChange();
-      paint();
+    function latestWeekIn(predicate) {
+      const matched = weeksSorted.filter(predicate);
+      return matched.length ? matched[matched.length - 1].weekOf : (weeksSorted[weeksSorted.length - 1] || {}).weekOf;
+    }
+
+    function switchTo(kind) {
+      if (mode() === kind) return;
+      const anchor = anchorDate();
+      if (kind === "week") {
+        const current = mode();
+        let pick = "";
+        if (current === "month") {
+          const ym = monthSel.value || thisMonth;
+          pick = latestWeekIn((w) => weekGroupMonth(w) === ym);
+        } else if (current === "quarter") {
+          pick = latestWeekIn((w) => quarterOfDate(w.range.end) === quarterSel.value || quarterOfDate(weekGroupMonth(w) + "-01") === quarterSel.value);
+        } else {
+          pick = latestWeekIn((w) => w.range.end.slice(0, 4) === yearSel.value || weekGroupMonth(w).slice(0, 4) === yearSel.value);
+        }
+        if (pick) apply("week", pick);
+        return;
+      }
+      if (kind === "month") {
+        let ym = anchor.slice(0, 7);
+        if (mode() === "quarter") {
+          const inQ = monthChoices.filter((item) => quarterOfDate(item + "-01") === quarterSel.value);
+          if (inQ.length) ym = inQ[inQ.length - 1];
+        } else if (mode() === "year") {
+          const inY = monthChoices.filter((item) => item.slice(0, 4) === yearSel.value);
+          if (inY.includes(thisMonth)) ym = thisMonth;
+          else if (inY.length) ym = inY[inY.length - 1];
+        } else if (mode() === "week") {
+          const w = weeks.find((x) => x.weekOf === weekSel.value);
+          if (w) ym = w.range.end.slice(0, 7);
+        }
+        if (!monthChoices.includes(ym)) ym = monthChoices[monthChoices.length - 1];
+        apply("month", ym);
+        return;
+      }
+      if (kind === "quarter") {
+        apply("quarter", quarterOfDate(anchor));
+        return;
+      }
+      apply("year", anchor.slice(0, 4));
     }
 
     function step(delta) {
       const m = mode();
-      const ids = m === "week" ? weeksSorted.map((w) => w.weekOf) : monthChoices;
-      const current = m === "week" ? weekSel.value : monthSel.value;
-      const idx = ids.indexOf(current);
+      const ids = idsFor(m);
+      const idx = ids.indexOf(currentFor(m));
       const nextIdx = idx + delta;
       if (idx < 0 || nextIdx < 0 || nextIdx >= ids.length) return;
-      if (m === "week") applyWeek(ids[nextIdx]);
-      else applyMonth(ids[nextIdx]);
+      apply(m, ids[nextIdx]);
     }
 
-    segWeek.addEventListener("click", () => {
-      if (mode() === "week") return;
-      const ym = monthSel.value || thisMonth;
-      const inMonth = weeksSorted.filter((w) => weekGroupMonth(w) === ym);
-      const pick = inMonth.length ? inMonth[inMonth.length - 1].weekOf : (weeksSorted[weeksSorted.length - 1] || {}).weekOf;
-      if (pick) applyWeek(pick);
-    });
-    segMonth.addEventListener("click", () => {
-      if (mode() === "month") return;
-      const w = weeks.find((x) => x.weekOf === weekSel.value);
-      applyMonth(w ? w.range.end.slice(0, 7) : thisMonth);
+    Object.keys(seg).forEach((key) => {
+      seg[key].addEventListener("click", () => switchTo(key));
     });
     prev.addEventListener("click", () => step(-1));
     next.addEventListener("click", () => step(1));
@@ -2177,25 +2337,53 @@ window.__SME_INSIGHT_DATA__ = {
     picker.addEventListener("click", (ev) => {
       const btn = ev.target.closest("button");
       if (!btn) return;
-      if (btn.dataset.week) applyWeek(btn.dataset.week);
-      else if (btn.dataset.month) applyMonth(btn.dataset.month);
+      if (btn.dataset.week) apply("week", btn.dataset.week);
+      else if (btn.dataset.month) apply("month", btn.dataset.month);
+      else if (btn.dataset.quarter) apply("quarter", btn.dataset.quarter);
+      else if (btn.dataset.year) apply("year", btn.dataset.year);
     });
 
     return { paint: paint, closePicker: closePicker };
   }
 
+  function copyOptions(from, to) {
+    [...from.options].forEach((opt) => {
+      const o = document.createElement("option");
+      o.value = opt.value;
+      o.textContent = opt.textContent;
+      to.appendChild(o);
+    });
+  }
+  const findingsWeek = $("findings-week");
+  const findingsMonth = $("findings-month");
+  copyOptions(weekSelect, findingsWeek);
+  copyOptions(monthSelect, findingsMonth);
+  findingsWeek.value = "";
+  findingsMonth.value = "";
+  $("findings-quarter").value = "";
+  $("findings-year").value = meta.coverageEnd.slice(0, 4);
 
-
-  const topPeriod = bindPeriodControl($("top-period"), weekSelect, monthSelect, () => {
+  const topPeriod = bindPeriodControl($("top-period"), {
+    week: weekSelect, month: monthSelect, quarter: $("top-quarter"), year: $("top-year")
+  }, () => {
     userChosePeriod = true;
     fallbackNote = "";
     renderTop();
   });
-  const commsPeriod = bindPeriodControl($("comms-period"), commsWeek, commsMonth, () => {
+  const commsPeriod = bindPeriodControl($("comms-period"), {
+    week: commsWeek, month: commsMonth, quarter: $("comms-quarter"), year: $("comms-year")
+  }, () => {
     renderComms();
+  });
+  const findingsPeriod = bindPeriodControl($("findings-period"), {
+    week: findingsWeek, month: findingsMonth, quarter: $("findings-quarter"), year: $("findings-year")
+  }, () => {
+    renderFindings();
   });
   topPeriod.paint();
   commsPeriod.paint();
+  findingsPeriod.paint();
+  renderFindings();
   document.addEventListener("click", (ev) => {
     document.querySelectorAll(".period-control").forEach((root) => {
       if (!root.contains(ev.target)) {
@@ -2210,6 +2398,7 @@ window.__SME_INSIGHT_DATA__ = {
     if (ev.key !== "Escape") return;
     topPeriod.closePicker();
     commsPeriod.closePicker();
+    findingsPeriod.closePicker();
   });
 
   // Deep-link panels via ?panel=

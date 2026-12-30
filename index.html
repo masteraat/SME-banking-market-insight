@@ -51,27 +51,24 @@
             </label>
           </div>
           <div class="filter-row filter-row-period">
-            <label>Start date
-              <input type="date" id="f-start" />
-            </label>
-            <label>End date
-              <input type="date" id="f-end" />
-            </label>
-            <label>Month
-              <select id="f-month"><option value="">Any month</option></select>
-            </label>
-            <label>Quarter
-              <select id="f-quarter">
-                <option value="">Any quarter</option>
-                <option value="2026-Q4">2026 Q4</option>
-                <option value="2026-Q3">2026 Q3</option>
-                <option value="2026-Q2">2026 Q2</option>
-                <option value="2026-Q1">2026 Q1</option>
-              </select>
-            </label>
-            <label>Year
-              <select id="f-year"><option value="">Any year</option><option value="2026">2026</option></select>
-            </label>
+            <div class="period-control" id="findings-period">
+              <div class="period-seg" role="group" aria-label="Period type">
+                <button type="button" data-mode="week">Week</button>
+                <button type="button" data-mode="month">Month</button>
+                <button type="button" data-mode="quarter">Quarter</button>
+                <button type="button" data-mode="year">Year</button>
+              </div>
+              <div class="period-nav">
+                <button type="button" class="period-prev" aria-label="Previous period">‹</button>
+                <button type="button" class="period-label" aria-haspopup="dialog" aria-expanded="false"></button>
+                <button type="button" class="period-next" aria-label="Next period">›</button>
+              </div>
+              <div class="period-picker" hidden></div>
+              <select id="findings-week" hidden></select>
+              <select id="findings-month" hidden></select>
+              <select id="findings-quarter" hidden></select>
+              <select id="findings-year" hidden></select>
+            </div>
           </div>
         </div>
         <p class="muted" id="filterCount"></p>
@@ -82,11 +79,13 @@
     <section id="panel-top" class="panel active">
       <div class="card">
         <h2>Top moves</h2>
-        <p class="muted">Ranked by uniqueness versus peers and market impact. Select a week or a month, and one or more areas. If the previous full week is too short for a meaningful summary, the site opens on the monthly view. Use Expand on a move to open the full analysis.</p>
+        <p class="muted">Ranked by uniqueness versus peers and market impact. Select a week, month, quarter or year, and one or more areas. If the previous full week is too short for a meaningful summary, the site opens on the monthly view. Use Expand on a move to open the full analysis.</p>
         <div class="period-control" id="top-period">
           <div class="period-seg" role="group" aria-label="Period type">
             <button type="button" data-mode="week">Week</button>
             <button type="button" data-mode="month">Month</button>
+            <button type="button" data-mode="quarter">Quarter</button>
+            <button type="button" data-mode="year">Year</button>
           </div>
           <div class="period-nav">
             <button type="button" class="period-prev" aria-label="Previous period">‹</button>
@@ -96,6 +95,8 @@
           <div class="period-picker" hidden></div>
           <select id="top-week" hidden></select>
           <select id="top-month" hidden></select>
+          <select id="top-quarter" hidden></select>
+          <select id="top-year" hidden></select>
         </div>
         <div class="area-picks" id="top-areas" aria-label="Areas"></div>
       </div>
