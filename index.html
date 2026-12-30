@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SME Banking Market Insight | Hong Kong Business Banking</title>
+  <meta name="description" content="Weekly market insight on Connected Banking, Offshore Banking and Smart Branch for Hong Kong SME banking." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="wrap">
+      <h1>SME Banking Market Insight</h1>
+      <p>Connected Banking · Offshore Banking · Smart Branch · Data &amp; Applied insights · Conversational banking — curated for Business Banking in Hong Kong. Public-source findings only.</p>
+      <div class="meta-row">
+        <span class="badge" id="coverageBadge">Coverage loading…</span>
+        <span class="badge">Timezone: Asia/Hong_Kong</span>
+        <span class="badge">Updated: 30 Dec 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Primary">
+    <div class="wrap">
+      <button type="button" class="active" data-panel="top">Top moves</button>
+      <button type="button" data-panel="comms">Top market exposure</button>
+      <button type="button" data-panel="findings">All findings</button>
+      <button type="button" data-panel="overview">About this site</button>
+    </div>
+  </nav>
+
+  <main>
+    <section id="panel-findings" class="panel">
+      <div class="card">
+        <h2>Filters</h2>
+        <div class="filters" id="filters">
+          <label>Area
+            <select id="f-area"><option value="">All areas</option></select>
+          </label>
+          <label>Competitor type
+            <select id="f-type"><option value="">All types</option></select>
+          </label>
+          <label>Competitor / entity
+            <select id="f-entity"><option value="">All entities</option></select>
+          </label>
+          <label>Start date
+            <input type="date" id="f-start" />
+          </label>
+          <label>End date
+            <input type="date" id="f-end" />
+          </label>
+          <label>Month
+            <select id="f-month"><option value="">Any month</option></select>
+          </label>
+          <label>Quarter
+            <select id="f-quarter">
+              <option value="">Any quarter</option>
+              <option value="2026-Q4">2026 Q4</option>
+              <option value="2026-Q3">2026 Q3</option>
+              <option value="2026-Q2">2026 Q2</option>
+              <option value="2026-Q1">2026 Q1</option>
+            </select>
+          </label>
+          <label>Year
+            <select id="f-year"><option value="">Any year</option><option value="2026">2026</option></select>
+          </label>
+        </div>
+        <div class="quick-range" id="quickRange"></div>
+        <p class="muted" id="filterCount"></p>
+      </div>
+      <div class="finding-grid" id="findingList"></div>
+    </section>
+
+    <section id="panel-top" class="panel active">
+      <div class="card">
+        <h2>Top moves</h2>
+        <p class="muted">Ranked by uniqueness versus peers and market impact. Select a week or a month (This month, or an earlier month such as Nov 2026), and one or more areas. If the previous full week is too short for a meaningful summary, the site opens on the monthly view. Use Expand on a move to open the full analysis.</p>
+        <div class="filters">
+          <label>Week
+            <select id="top-week"></select>
+          </label>
+          <label>Month
+            <select id="top-month"></select>
+          </label>
+        </div>
+        <div class="area-picks" id="top-areas" aria-label="Areas"></div>
+      </div>
+      <div id="topList"></div>
+    </section>
+
+    <section id="panel-comms" class="panel">
+      <div id="commsPanel"></div>
+    </section>
+    <section id="panel-overview" class="panel">
+      <div class="stats" id="stats"></div>
+      <div class="note-box muted" id="overviewNote"></div>
+      <div class="card">
+        <h2>About this site</h2>
+        <p class="muted">Coverage runs from 1 January 2026 through 27 December 2026. Filter findings by area, competitor type, name and date range. <strong>Top moves</strong> shows the ranked moves for the selected week or month. Use Expand on a move to open the full analysis. All source links are public.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Business Banking market insight for Aaron Tses. Sources are official authorities, bank/fintech announcements and reliable media. Findings are not investment advice. WeChat and Xiaohongshu research deferred.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
