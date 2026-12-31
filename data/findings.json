@@ -592,7 +592,6 @@
         "end": "2026-09-27"
       },
       "gaps": [
-        "No confirmed Connected Banking announcements in this week.",
         "No confirmed Smart Branch capability that improves the in-branch customer experience in this week.",
         "No confirmed Data & Applied insights announcements in this week."
       ]
@@ -743,7 +742,6 @@
         "end": "2026-12-20"
       },
       "gaps": [
-        "No confirmed Connected Banking announcements in this week.",
         "No confirmed Smart Branch capability that improves the in-branch customer experience in this week.",
         "No confirmed Data & Applied insights announcements in this week.",
         "No confirmed Conversational banking announcements in this week."
@@ -814,6 +812,31 @@
       "rankScore": 20
     },
     {
+      "id": "2026-01-22-aspire-local-cny-payouts",
+      "announcementDate": "2026-01-22",
+      "weekOf": "2026-01-19",
+      "entity": "Aspire",
+      "competitorType": "Fintech",
+      "area": "Offshore Banking",
+      "targetCustomer": "Hong Kong businesses / SMEs using Aspire, paying suppliers in mainland China or returning funds to their own accounts in China.",
+      "title": "Aspire launches local CNY payouts to China for Hong Kong businesses",
+      "summary": "On 22 January 2026 Aspire announced that it had launched local Chinese Yuan (CNY) payouts to China for businesses in Hong Kong, giving them a faster, simpler way to pay suppliers in mainland China or bring funds back into their own accounts. Aspire customers can send CNY directly to Chinese bank accounts via local rails, avoiding SWIFT transfers.",
+      "keyPoint": "Funds arrive the same day, with a 0.1% fee and transfer limits of up to CNY 350,000 per transfer. Suppliers receive funds directly in CNY. The feature is available to all Aspire customers in Hong Kong for supplier payments and returning funds to their own individual accounts in China. Support for CNY payments for services will be introduced in a future phase.",
+      "customerMeaning": "Hong Kong businesses can pay mainland Chinese suppliers, or move funds back to their own accounts in China, in CNY on the same day through local rails, at a stated 0.1% fee.",
+      "bankImplication": "Local-rail CNY payouts to mainland China, with same-day arrival and transparent low fees, are a cross-border payment option Hong Kong SMEs can compare. Review CNY payout speed and pricing for SME customers trading with mainland China.",
+      "sourceUrl": "https://aspireapp.com/en-hk/blog/aspire-launches-local-cny-payouts",
+      "sourceName": "Aspire Hong Kong blog",
+      "sourceQuality": "Official fintech announcement",
+      "highlight": "Aspire lets Hong Kong businesses send CNY directly to Chinese bank accounts via local rails, arriving the same day with a 0.1% fee.",
+      "keyPoints": [
+        "Aspire customers can send CNY **directly to Chinese bank accounts via local rails**, avoiding SWIFT transfers.",
+        "Funds arrive **the same day**, with a **0.1% fee** and transfer limits of up to CNY 350,000 per transfer.",
+        "Suppliers receive funds directly in CNY, and businesses can also return funds to their own or UBO's China account.",
+        "Available to all Aspire customers in Hong Kong for supplier payments and returning funds to their own individual accounts in China; CNY payments for services are planned for a future phase."
+      ],
+      "rankScore": 16
+    },
+    {
       "id": "2026-01-22-dah-sing-328-multicurrency-card",
       "announcementDate": "2026-01-22",
       "weekOf": "2026-01-19",
@@ -845,31 +868,6 @@
       "rankScore": 15
     },
     {
-      "id": "2026-01-22-aspire-local-cny-payouts",
-      "announcementDate": "2026-01-22",
-      "weekOf": "2026-01-19",
-      "entity": "Aspire",
-      "competitorType": "Fintech",
-      "area": "Offshore Banking",
-      "targetCustomer": "Hong Kong businesses / SMEs using Aspire, paying suppliers in mainland China or returning funds to their own accounts in China.",
-      "title": "Aspire launches local CNY payouts to China for Hong Kong businesses",
-      "summary": "On 22 January 2026 Aspire announced that it had launched local Chinese Yuan (CNY) payouts to China for businesses in Hong Kong, giving them a faster, simpler way to pay suppliers in mainland China or bring funds back into their own accounts. Aspire customers can send CNY directly to Chinese bank accounts via local rails, avoiding SWIFT transfers.",
-      "keyPoint": "Funds arrive the same day, with a 0.1% fee and transfer limits of up to CNY 350,000 per transfer. Suppliers receive funds directly in CNY. The feature is available to all Aspire customers in Hong Kong for supplier payments and returning funds to their own individual accounts in China. Support for CNY payments for services will be introduced in a future phase.",
-      "customerMeaning": "Hong Kong businesses can pay mainland Chinese suppliers, or move funds back to their own accounts in China, in CNY on the same day through local rails, at a stated 0.1% fee.",
-      "bankImplication": "Local-rail CNY payouts to mainland China, with same-day arrival and transparent low fees, are a cross-border payment option Hong Kong SMEs can compare. Review CNY payout speed and pricing for SME customers trading with mainland China.",
-      "sourceUrl": "https://aspireapp.com/en-hk/blog/aspire-launches-local-cny-payouts",
-      "sourceName": "Aspire Hong Kong blog",
-      "sourceQuality": "Official fintech announcement",
-      "highlight": "Aspire lets Hong Kong businesses send CNY directly to Chinese bank accounts via local rails, arriving the same day with a 0.1% fee.",
-      "keyPoints": [
-        "Aspire customers can send CNY **directly to Chinese bank accounts via local rails**, avoiding SWIFT transfers.",
-        "Funds arrive **the same day**, with a **0.1% fee** and transfer limits of up to CNY 350,000 per transfer.",
-        "Suppliers receive funds directly in CNY, and businesses can also return funds to their own or UBO's China account.",
-        "Available to all Aspire customers in Hong Kong for supplier payments and returning funds to their own individual accounts in China; CNY payments for services are planned for a future phase."
-      ],
-      "rankScore": 16
-    },
-    {
       "id": "2026-03-02-hkma-shanghai-mou",
       "announcementDate": "2026-03-02",
       "weekOf": "2026-03-02",
@@ -892,6 +890,30 @@
         "The aim is to help Shanghai connect to the international data ecosystem through Hong Kong."
       ],
       "rankScore": 21
+    },
+    {
+      "id": "2026-03-10-td-fispan-workday",
+      "announcementDate": "2026-03-10",
+      "weekOf": "2026-03-09",
+      "entity": "TD Bank U.S. and FISPAN",
+      "competitorType": "International Bank",
+      "area": "Connected Banking",
+      "targetCustomer": "U.S. business clients of TD Bank U.S.",
+      "title": "TD Bank U.S. and FISPAN add bank feeds inside Workday for U.S. business clients",
+      "summary": "On 10 March 2026, TD Bank U.S. expanded its embedded banking offering to include bank feeds inside Workday for U.S. business clients, in collaboration with FISPAN. TD said it is among the first U.S. banks to deliver bank feeds directly in Workday.",
+      "keyPoint": "The Workday bank feeds build on TD's existing integrations with QuickBooks, Microsoft Dynamics, NetSuite and Sage Intacct. TD said it planned to add payments, reconciliation and automated accounting tasks later in 2026, so clients could work in Workday without logging on to a separate TD portal.",
+      "customerMeaning": "U.S. business clients can see near real-time bank feeds inside Workday, reducing manual imports and the need for a separate treasury system.",
+      "bankImplication": "A North American bank is extending embedded banking from accounting packages into Workday, using FISPAN as the connectivity provider. This is an earlier example of the same Connected Banking model later announced by Customers Bank and FISPAN.",
+      "sourceUrl": "https://stories.td.com/us/en/article/td-advances-embedded-banking-for-u-s-businesses-with-workday-integration",
+      "sourceName": "TD Stories",
+      "sourceQuality": "Official bank announcement",
+      "highlight": "TD Bank U.S., with FISPAN, delivers bank feeds directly inside Workday for U.S. business clients.",
+      "keyPoints": [
+        "TD added **bank feeds directly in Workday** for U.S. business clients, in collaboration with **FISPAN**.",
+        "The deployment builds on TD integrations with **QuickBooks**, **Microsoft Dynamics**, **NetSuite** and **Sage Intacct**.",
+        "TD planned later capabilities so clients could **make payments, reconcile bank accounts and automate accounting tasks** inside Workday."
+      ],
+      "rankScore": 27
     },
     {
       "id": "2026-05-06-airwallex-may",
@@ -990,6 +1012,30 @@
       "rankScore": 9
     },
     {
+      "id": "2026-08-05-fis-digital-one-commercial-apac",
+      "announcementDate": "2026-08-05",
+      "weekOf": "2026-08-03",
+      "entity": "FIS",
+      "competitorType": "Fintech",
+      "area": "Connected Banking",
+      "targetCustomer": "Banks serving business customers, from small businesses to large enterprises, in APAC. The release also cites HKMA technology requirements for banks.",
+      "title": "FIS launches Digital One Commercial in APAC, with ERP and accounting integration for banks",
+      "summary": "On 5 August 2026, FIS launched Digital One Commercial in APAC, completing the platform's global rollout. It is a commercial banking platform that banks can use to serve business customers, and it includes direct integration with ERP and accounting platforms.",
+      "keyPoint": "The platform is core-agnostic and API-first. It supports real-time, multi-rail payments, trade finance and multi-entity liquidity management, and it can embed banking services into business workflows through ERP and accounting integrations. FIS said a leading APAC bank already runs it across 15 countries.",
+      "customerMeaning": "Business customers of banks that use the platform can have banking services placed in the ERP or accounting systems they already use, rather than switching to a separate banking portal.",
+      "bankImplication": "FIS is offering APAC banks infrastructure to embed commercial banking in client ERP workflows. This is a vendor platform for banks, not a launch by one named bank, but it shows Connected Banking being packaged for banks serving SMEs and corporates.",
+      "sourceUrl": "https://www.fisglobal.com/about-us/media-room/press-release/2026/fis-launches-digital-one-commercial-to-help-apac-banks",
+      "sourceName": "FIS press release",
+      "sourceQuality": "Official company announcement",
+      "highlight": "Digital One Commercial gives APAC banks a commercial banking platform that can embed banking services into ERP and accounting workflows.",
+      "keyPoints": [
+        "FIS launched **Digital One Commercial** in APAC on 5 August 2026, completing its global rollout.",
+        "**Direct integration with ERP and accounting platforms** embeds banking services into business workflows.",
+        "The platform is aimed at banks serving **small businesses through to large enterprises**."
+      ],
+      "rankScore": 28
+    },
+    {
       "id": "2026-09-01-aspire-mcp",
       "announcementDate": "2026-09-01",
       "weekOf": "2026-08-31",
@@ -1014,6 +1060,30 @@
         "The same release says Aspire Yield and Aspire Premium are now available in Hong Kong."
       ],
       "rankScore": 12
+    },
+    {
+      "id": "2026-09-03-fis-embedded-banking-platform",
+      "announcementDate": "2026-09-03",
+      "weekOf": "2026-08-31",
+      "entity": "FIS",
+      "competitorType": "Fintech",
+      "area": "Connected Banking",
+      "targetCustomer": "Corporate customers of U.S. banks. Pilot banks named are Cogent Bank, Commercial Bank of California and M&T Bank.",
+      "title": "FIS launches Embedded Banking Platform so banks can offer accounts and payments inside business software",
+      "summary": "On 3 September 2026, FIS launched FIS Embedded Banking Platform, its first embedded finance offering built specifically for banks. It lets U.S. banks offer banking services inside the business software their corporate customers already use.",
+      "keyPoint": "Banks can offer accounts, card issuing, accounts receivable and payable, and expense management inside accounting software and business tools. Accounts stay on the bank's own balance sheet. FIS named pilot banks including Cogent Bank, Commercial Bank of California and M&T Bank, with accounts and payments planned for the fourth quarter of 2026.",
+      "customerMeaning": "Corporate customers can open accounts and move money inside the software they use to run the business, without switching to a separate banking portal.",
+      "bankImplication": "A major banking-technology provider is giving banks a way to place accounts and payments inside customer software while keeping the deposit relationship. This is infrastructure for banks, with customer availability planned later in 2026.",
+      "sourceUrl": "https://www.fisglobal.com/about-us/media-room/press-release/2026/fis-launches-embedded-banking-platform",
+      "sourceName": "FIS press release",
+      "sourceQuality": "Official company announcement",
+      "highlight": "FIS Embedded Banking Platform lets banks put accounts and payments inside the business software corporate customers already use.",
+      "keyPoints": [
+        "Banks can offer **accounts, card issuing, receivables, payables and expense management** inside accounting software and business tools.",
+        "Accounts remain on the **bank's own balance sheet**, so the bank keeps the customer relationship.",
+        "Pilot banks include **Cogent Bank**, **Commercial Bank of California** and **M&T Bank**, with accounts and payments planned for **Q4 2026**."
+      ],
+      "rankScore": 29
     },
     {
       "id": "2026-09-08-airwallex-t0",
@@ -1075,6 +1145,30 @@
         "CNCBI says the service currently covers **SMEs, institutions and groups** in sectors such as healthcare and education."
       ],
       "rankScore": 8
+    },
+    {
+      "id": "2026-09-24-treasurup-apideck",
+      "announcementDate": "2026-09-24",
+      "weekOf": "2026-09-21",
+      "entity": "TreasurUp and Apideck",
+      "competitorType": "Fintech",
+      "area": "Connected Banking",
+      "targetCustomer": "Business banks in Europe and North America, and their business clients.",
+      "title": "TreasurUp and Apideck partner on white-label ERP-embedded banking for business banks",
+      "summary": "On 24 September 2026, Apideck announced a partnership with TreasurUp that gives business banks a white-label, bank-branded ERP-embedded banking offer, connected to more than 50 accounting and ERP systems.",
+      "keyPoint": "The offer starts with account balances, payment orchestration and reconciliation, and can add FX execution, FX hedging, cash flow forecasting and liquidity management. It is available to banks in Europe and North America. Named systems include QuickBooks Online, Sage Intacct, NetSuite and Dynamics 365 Business Central in North America, and Xero and Sage in the UK.",
+      "customerMeaning": "A business client can connect its accounting system once, then review payment proposals, receive bank feeds and, where offered, see FX and cash-flow information inside that system, under the bank's brand.",
+      "bankImplication": "Connectivity providers are packaging ERP-embedded banking so a bank can appear inside the client's accounting system without building a separate integration for each ERP. This is a vendor partnership for banks, not a launch by one named bank.",
+      "sourceUrl": "https://www.apideck.com/blog/treasurup-apideck-partnership-erp-embedded-banking",
+      "sourceName": "Apideck",
+      "sourceQuality": "Official company announcement",
+      "highlight": "TreasurUp and Apideck offer business banks a bank-branded embedded banking experience inside clients' ERP and accounting systems.",
+      "keyPoints": [
+        "The partnership gives business banks a **white-label, bank-branded** ERP-embedded offer.",
+        "Capabilities start with **account balances, payment orchestration and reconciliation**, with optional FX, forecasting and liquidity tools.",
+        "It is available to banks in **Europe and North America**, connected to **50+** accounting and ERP systems."
+      ],
+      "rankScore": 30
     },
     {
       "id": "2026-09-25-dbs-joy-agentic",
@@ -1147,6 +1241,54 @@
         "HSBC says it accesses an average of **1.5 million** CDI information feeds each month."
       ],
       "rankScore": 2
+    },
+    {
+      "id": "2026-10-12-sap-pay",
+      "announcementDate": "2026-10-12",
+      "weekOf": "2026-10-12",
+      "entity": "SAP",
+      "competitorType": "ERP vendor",
+      "area": "Connected Banking",
+      "targetCustomer": "Finance teams using SAP Cloud ERP. SAP Pay is generally available in the United States and the United Kingdom.",
+      "title": "SAP announces SAP Pay, embedding payment execution in SAP Cloud ERP",
+      "summary": "On 12 October 2026, SAP announced SAP Pay, a payment service embedded in SAP Cloud ERP. When an invoice is approved, payment and reconciliation can occur in the same workflow. SAP said the service is generally available in the United States and the United Kingdom.",
+      "keyPoint": "SAP Pay is delivered through Tereina, a wholly owned SAP subsidiary and regulated payment-service provider. It supports EFT, wire transfers, checks, and stablecoin-based settlement for cross-border transactions. SAP also said it supports bank API integrations and connectivity to more than 10,000 financial institutions through SWIFT.",
+      "customerMeaning": "Finance teams can execute and reconcile a payment inside the ERP after invoice approval, instead of moving to a banking portal or payment file.",
+      "bankImplication": "An ERP vendor is embedding payment execution in its own software, which can reduce the bank's role in the daily payment workflow. The announcement also mentions stablecoin settlement, alongside EFT, wires and checks.",
+      "sourceUrl": "https://news.sap.com/2026/10/sap-advances-finance-operations-embedded-payments-new-consolidation-capabilities-expanded-ai/",
+      "sourceName": "SAP News Center",
+      "sourceQuality": "Official company announcement",
+      "highlight": "SAP Pay embeds payment execution and reconciliation inside SAP Cloud ERP.",
+      "keyPoints": [
+        "**SAP Pay** embeds payment execution directly in **SAP Cloud ERP**.",
+        "It supports **EFT, wire transfers, checks**, and **stablecoin-based settlement** for cross-border transactions.",
+        "SAP Pay is generally available in the **United States and the United Kingdom**."
+      ],
+      "rankScore": 31
+    },
+    {
+      "id": "2026-10-26-cobase-business-central",
+      "announcementDate": "2026-10-26",
+      "weekOf": "2026-10-26",
+      "entity": "Cobase",
+      "competitorType": "Fintech",
+      "area": "Connected Banking",
+      "targetCustomer": "Finance and treasury teams using Microsoft Dynamics 365 Business Central.",
+      "title": "Cobase launches a Business Central connector for bank payments and statements",
+      "summary": "On 26 October 2026, Cobase announced the Cobase Bank Connector for Microsoft Dynamics 365 Business Central, available through Microsoft AppSource. It connects Business Central to banks for payments and bank statements.",
+      "keyPoint": "Payments initiated from Payment Journals in Business Central are transferred to Cobase for centralised approval and delivery to the relevant banks. Bank statements are collected from connected banks and imported into Business Central for reconciliation.",
+      "customerMeaning": "Finance teams can send payments and import bank statements from within Business Central, with centralised approval, rather than using separate bank portals.",
+      "bankImplication": "A connectivity provider is putting multi-bank payments and statement feeds inside Business Central. Banks that are not present in that workflow risk losing day-to-day payment activity to the connector.",
+      "sourceUrl": "https://www.cobase.com/news/cobase-brings-bank-connectivity-to-microsoft-dynamics-365-business-central",
+      "sourceName": "Cobase",
+      "sourceQuality": "Official company announcement",
+      "highlight": "The Cobase Bank Connector links Business Central payment journals and bank reconciliation to connected banks.",
+      "keyPoints": [
+        "Payments from **Business Central Payment Journals** are sent to Cobase for approval and delivery to banks.",
+        "**Bank statements** are collected from connected banks and imported into Business Central.",
+        "The connector is available through **Microsoft AppSource**."
+      ],
+      "rankScore": 32
     },
     {
       "id": "2026-10-26-hsbc-hsbcnio",
@@ -1227,6 +1369,41 @@
         "Dated by the product help article's updated date of **3 November 2026**; the migration article was updated on 2 December 2026."
       ],
       "rankScore": 22
+    },
+    {
+      "id": "2026-11-10-sage-adyen-mastercard",
+      "announcementDate": "2026-11-10",
+      "weekOf": "2026-11-09",
+      "entity": "Sage, Adyen and Mastercard",
+      "competitorType": "ERP vendor",
+      "area": "Connected Banking",
+      "targetCustomer": "Small and mid-sized businesses using Sage accounting software, starting with Sage 50, Sage 100 and Sage Active in France.",
+      "title": "Sage partners with Adyen and Mastercard to bring business accounts and debit cards into its accounting software",
+      "summary": "On 10 November 2026, Sage announced partnerships with Adyen and Mastercard to develop integrated financial services for small businesses. The service is designed to bring a business account, debit card, payments and reconciliation into Sage software, starting in France.",
+      "keyPoint": "Adyen will provide Banking-as-a-Service infrastructure and onboarding for the first implementation in France. Mastercard will support the debit card capabilities. Sage said the service is designed to complement customers' existing banking relationships rather than replace them. A French Sage release dates the announcement 9 November 2026.",
+      "customerMeaning": "Small businesses would be able to make payments, manage spending with debit cards and keep banking activity connected to their accounting workflows in Sage.",
+      "bankImplication": "An accounting-software provider is developing embedded business accounts and cards inside the software SMEs already use. Banks remain relevant if the service complements existing accounts, but the daily banking workflow moves into the accounting platform.",
+      "sourceUrl": "https://www.sage.com/investors/investor-downloads/press-releases/2026/11/sage-partners-with-adyen-and-mastercard-to-deliver-business-accounts/",
+      "sourceName": "Sage investor relations press release",
+      "sourceQuality": "Official company announcement",
+      "highlight": "Sage is developing business accounts, debit cards, payments and reconciliation inside its SMB accounting software, starting in France.",
+      "keyPoints": [
+        "Sage is developing **business account, debit card, payment and reconciliation** capabilities inside its software.",
+        "**Adyen** provides Banking-as-a-Service infrastructure for the first implementation in **France**.",
+        "The first implementation is planned for **Sage 50, Sage 100 and Sage Active**.",
+        "Sage said the service is designed to **complement existing banking relationships**, not replace them."
+      ],
+      "additionalSources": [
+        {
+          "name": "Adyen press release, 10 November 2026",
+          "url": "https://www.adyen.com/press-and-media/adyen-sage-partnership"
+        },
+        {
+          "name": "Sage France press release, dated 9 November 2026",
+          "url": "https://www.sage.com/fr-fr/actualites/communiques-presse/2026/11/adyen-et-mastercard/"
+        }
+      ],
+      "rankScore": 33
     },
     {
       "id": "2026-11-25-dualentry-airwallex",
@@ -1332,6 +1509,42 @@
       "rankScore": 25
     },
     {
+      "id": "2026-12-15-customers-bank-fispan",
+      "announcementDate": "2026-12-15",
+      "weekOf": "2026-12-14",
+      "entity": "Customers Bank and FISPAN",
+      "competitorType": "International Bank",
+      "area": "Connected Banking",
+      "targetCustomer": "Commercial clients, described as mid-market and enterprise clients.",
+      "title": "Customers Bank and FISPAN launch Customers Bank Connect, bringing banking into clients' ERP systems",
+      "summary": "On 15 December 2026, Customers Bank, a US bank, and FISPAN announced Customers Bank Connect, an AI-enhanced embedded banking solution that puts banking data and payment workflows inside a commercial client's ERP or accounting system. Customers Bank's own site already described Customers Bank Connect as of May 2026, so this date is the announced FISPAN collaboration rather than necessarily the product's first appearance.",
+      "keyPoint": "Clients can receive automated transaction history and prior-day balances in the ERP, and initiate, approve and manage ACH and wire transfers without leaving their accounting system. The release also describes payment runs generated from a plain-language description, with human approval before submission, an AI product assistant, vendor payment details stored in the ERP, and Positive Pay check verification. Named integrations are Oracle NetSuite, Sage Intacct, Microsoft Dynamics 365 Business Central, QuickBooks Online and Workday.",
+      "customerMeaning": "Commercial clients can view balances, start and approve payments, and reconcile transactions without switching between the bank portal and their ERP or accounting software.",
+      "bankImplication": "A US bank is using a specialist connectivity provider to put bank feeds, payments and reconciliation inside the ERP systems commercial clients already use. This is a Connected Banking benchmark for embedding banking in client workflows, including AI support inside the ERP. Assess whether SME clients, including China-based businesses that use accounting software, would value a similar in-ERP experience.",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/customers-bank-and-fispan-launch-customers-bank-connect-to-bring-banking-directly-into-clients-erp-systems-302967056.html",
+      "sourceName": "FISPAN press release on PR Newswire",
+      "sourceQuality": "Official company announcement",
+      "highlight": "Customers Bank Connect puts balances, ACH and wire payments, and reconciliation inside commercial clients' ERP and accounting systems.",
+      "keyPoints": [
+        "Automated feeds deliver **transaction history and prior-day balances** directly to the ERP.",
+        "Users can initiate, approve and manage **ACH and wire transfers** without leaving their accounting interface.",
+        "Payment runs can be generated from a **plain-language description**, with **human approval** before submission.",
+        "Named integrations include **Oracle NetSuite**, **Sage Intacct**, **Microsoft Dynamics 365 Business Central**, **QuickBooks Online** and **Workday**.",
+        "The target is **commercial clients**, described as mid-market and enterprise clients."
+      ],
+      "additionalSources": [
+        {
+          "name": "FISPAN, Customers Bank Connect",
+          "url": "https://fispan.com/customers-bank-connect/"
+        },
+        {
+          "name": "Customers Bank, family office page describing Customers Bank Connect as of May 2026",
+          "url": "https://www.customersbank.com/commercial/family-offices/"
+        }
+      ],
+      "rankScore": 24
+    },
+    {
       "id": "2026-12-16-aspire-hong-kong-sea-local-accounts",
       "announcementDate": "2026-12-16",
       "weekOf": "2026-12-14",
@@ -1386,6 +1599,30 @@
         "The Shenzhen-Hong Kong platform alone has facilitated **HK$2.6 billion** in personal and corporate loans."
       ],
       "rankScore": 1
+    },
+    {
+      "id": "2026-12-24-moneytree-netsuite-japan-bank-feeds",
+      "announcementDate": "2026-12-24",
+      "weekOf": "2026-12-21",
+      "entity": "Moneytree",
+      "competitorType": "Fintech",
+      "area": "Connected Banking",
+      "targetCustomer": "Companies using NetSuite that hold accounts at Japanese financial institutions.",
+      "title": "Moneytree connects Moneytree LINK to NetSuite Japan Bank Feeds",
+      "summary": "On 24 December 2026, Moneytree announced that Moneytree LINK connects to NetSuite Japan Bank Feeds. Companies using NetSuite can automatically import bank-account and credit-card transaction data from Japanese financial institutions.",
+      "keyPoint": "Japan Bank Feeds automatically imports account and credit-card data from Japanese financial institutions into NetSuite. Moneytree said the connection supports account management, reconciliation and financial close.",
+      "customerMeaning": "NetSuite users can bring Japanese bank and card transactions into NetSuite automatically, reducing manual entry and reconciliation.",
+      "bankImplication": "A financial-data platform is connecting Japanese bank data to NetSuite. This is a bank-feed connection through an aggregator, rather than a bank launching its own embedded banking product.",
+      "sourceUrl": "https://getmoneytree.com/press-release-jp/202612-moneytreelink-oracle-netsuite",
+      "sourceName": "Moneytree press release",
+      "sourceQuality": "Official company announcement",
+      "highlight": "Moneytree LINK connects to NetSuite Japan Bank Feeds so companies can automatically import Japanese bank and card transactions.",
+      "keyPoints": [
+        "**Moneytree LINK** connects to **NetSuite Japan Bank Feeds**.",
+        "Companies can automatically import **bank account and credit-card transaction data** from Japanese financial institutions into NetSuite.",
+        "The stated uses are **account management, reconciliation and financial close**."
+      ],
+      "rankScore": 34
     },
     {
       "id": "2026-12-27-erp-bank-direct-attacks",
@@ -1972,7 +2209,7 @@
       "The week’s only confirmed move is Shanghai Commercial Bank’s **robotic safe-deposit** upgrade at West Point Branch."
     ],
     "week:2026-09-21": [
-      "Two moves this week: China CITIC Bank International extended **Payment Connect** to southbound merchant receivables for SME merchants, and **DBS Joy agentic AI** launched for corporate and SME customers on DBS IDEAL."
+      "This week covers China CITIC Bank International's **Payment Connect** southbound merchant receivables for SME merchants, **DBS Joy agentic AI** for corporate and SME customers, and the **TreasurUp and Apideck** partnership on ERP-embedded banking for business banks."
     ],
     "week:2026-10-05": [
       "Both moves advance **CDI / CargoX trade data**: the HKMA Solution Day results and HSBC’s expanded CDI cargo and Qichacha partnerships."
@@ -1990,16 +2227,16 @@
       "The week’s only confirmed move is Bank of East Asia’s **OneBiz** cross-border payments for SMEs expanding overseas."
     ],
     "week:2026-12-14": [
-      "Both moves expand **local-currency cross-border payments**: Airwallex added **local Latin American payment rails** and real-time Spend budgets, while Aspire brought **local MYR, IDR, PHP and VND accounts** to Hong Kong businesses for collections and payouts in Southeast Asia."
+      "This week combines **embedded banking in the ERP** with **local-currency cross-border payments**: Customers Bank and FISPAN announced **Customers Bank Connect**, while Airwallex added **local Latin American payment rails** and Aspire brought **local MYR, IDR, PHP and VND accounts** to Hong Kong businesses."
     ],
     "week:2026-12-21": [
-      "The Greater Bay Area data-platform linkage and the reported Kingdee and Yonyou attacks do not share a meaningful common theme."
+      "This week includes the Greater Bay Area data-platform linkage, **Moneytree** connecting Japanese bank feeds to NetSuite, and the reported Kingdee and Yonyou attacks on ERP links that send payments directly to banks."
     ],
     "month:2026-01": [
       "January pairs **cargo-data trade finance** (the HKMA CargoX Recommendation Report and PAObank's Port Community System pilot) with **SME cross-border payments** (Dah Sing's multi-currency business debit card and Aspire's local CNY payouts to China)."
     ],
     "month:2026-03": [
-      "March’s confirmed move is the **Shanghai–Hong Kong MoU** tying digitised cargo trade to CDI and CargoX."
+      "March combines the **Shanghai–Hong Kong MoU** tying digitised cargo trade to CDI and CargoX with **TD Bank U.S.** adding **Workday bank feeds** for U.S. business clients."
     ],
     "month:2026-05": [
       "May pairs **Airwallex ERP/Spend connectivity** with the HKMA **CargoX Pilot** across 21 banks."
@@ -2008,20 +2245,20 @@
       "July combines Airwallex **AgentOS** for operating accounts through AI agents with Shanghai Commercial Bank's **in-branch robotic safe deposit** service."
     ],
     "month:2026-09": [
-      "September combines **AI access to business accounts** (Aspire MCP), Airwallex **T:0** AI-native accounting, China CITIC Bank International's **Payment Connect southbound merchant receivables** for SME merchants, and **DBS Joy agentic AI** for corporates and SMEs."
+      "September combines **AI access to business accounts** (Aspire MCP), Airwallex **T:0** AI-native accounting, FIS **Embedded Banking Platform**, the **TreasurUp and Apideck** ERP-embedded banking partnership, China CITIC Bank International's **Payment Connect southbound merchant receivables** for SME merchants, and **DBS Joy agentic AI** for corporates and SMEs."
     ],
     "month:2026-10": [
-      "October combines **CDI / CargoX** data moves (HKMA Solution Day results and HSBC's expanded data partnerships) with HSBC **HSBCnio** embedded transaction banking for corporate and institutional clients."
+      "October combines **CDI / CargoX** data moves (HKMA Solution Day results and HSBC's expanded data partnerships) with embedded banking moves: HSBC **HSBCnio**, **SAP Pay** in SAP Cloud ERP, and the **Cobase** Business Central bank connector."
     ],
     "month:2026-11": [
-      "November spans **agentic finance policy** (Project SAGE), **offshore trade payments** (XTransfer–BOCHK), a **multi-currency business card** (Currenxie), **ERP sync** (DualEntry–Airwallex) and **cybersecurity** measures for SMEs."
+      "November spans **offshore trade payments** (XTransfer–BOCHK), a **multi-currency business card** (Currenxie), **ERP sync** (DualEntry–Airwallex), **Sage embedded business accounts** with Adyen and Mastercard, and **cybersecurity** measures for SMEs."
     ],
     "month:2026-12": [
-      "December combines **cross-border SME banking** (OneBiz, Airwallex LATAM rails, Aspire local Southeast Asian currency accounts for Hong Kong businesses, and GBA validation) with **ERP-link security** risk."
+      "December combines **cross-border SME banking** (OneBiz, Airwallex LATAM rails, Aspire local Southeast Asian currency accounts for Hong Kong businesses, and GBA validation) with **embedded banking in the ERP** (Customers Bank Connect and Moneytree’s NetSuite Japan Bank Feeds) and **ERP-link security** risk."
     ],
     "all": [
       "Across 2026, **CDI / CargoX** and the Greater Bay Area validation linkage dominate Data & Applied insights, joined by PAObank's Port Community System pilot.",
-      "Connected Banking is defined by **ERP and accounting sync**, **AI-agent and embedded access** (Airwallex AgentOS, Aspire MCP, HSBC HSBCnio), and the **security of ERP payment links**.",
+      "Connected Banking is defined by **ERP and accounting sync**, **AI-agent and embedded access** (Airwallex AgentOS, Aspire MCP, HSBC HSBCnio), **bank and vendor embedded-banking launches** including Customers Bank Connect, TD Bank U.S. Workday feeds, FIS, Sage, TreasurUp and Apideck, Cobase, SAP Pay and Moneytree, and the **security of ERP payment links**.",
       "Offshore Banking includes **multi-currency business cards** with no FX transaction fees from Dah Sing and Currenxie, alongside cross-border payment and collection propositions, including China CITIC Bank International's Payment Connect southbound merchant receivables and Aspire's local CNY payouts to China.",
       "Conversational banking moved from **DBS Joy agentic** product delivery to **HKMA Project SAGE** governance."
     ],
@@ -2032,10 +2269,25 @@
       "The week's only confirmed move is Airwallex **T:0**, an AI-native accounting tool that builds books from real-time financial data."
     ],
     "week:2026-10-26": [
-      "The week's only confirmed move is HSBC **HSBCnio**, which brings transaction banking into corporate and institutional clients' channels, workflows and APIs."
+      "This week combines HSBC **HSBCnio**, which brings transaction banking into corporate and institutional clients' channels, workflows and APIs, with the **Cobase** connector for bank payments and statements in Business Central."
     ],
     "week:2026-08-31": [
-      "The week's only confirmed move is **Aspire MCP**, which connects an Aspire account to AI assistants, alongside the launch of multi-currency cards in Hong Kong."
+      "This week combines **Aspire MCP**, which connects an Aspire account to AI assistants, with FIS launching its **Embedded Banking Platform** so banks can offer accounts and payments inside business software."
+    ],
+    "week:2026-03-09": [
+      "The week’s only confirmed move is **TD Bank U.S.** adding **Workday bank feeds** for U.S. business clients, in collaboration with FISPAN."
+    ],
+    "week:2026-08-03": [
+      "The week’s only confirmed move is FIS launching **Digital One Commercial** in APAC, including ERP and accounting integration for banks."
+    ],
+    "month:2026-08": [
+      "August’s confirmed move is FIS launching **Digital One Commercial** in APAC, a commercial banking platform for banks that can embed banking services in ERP and accounting workflows."
+    ],
+    "week:2026-10-12": [
+      "The week’s only confirmed move is **SAP Pay**, which embeds payment execution in SAP Cloud ERP."
+    ],
+    "week:2026-11-09": [
+      "The week’s only confirmed move is **Sage**, with Adyen and Mastercard, developing business accounts and debit cards inside Sage accounting software."
     ]
   }
 }
