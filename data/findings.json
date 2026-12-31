@@ -1307,22 +1307,29 @@
       "entity": "Bank of East Asia",
       "competitorType": "Local Bank",
       "area": "Offshore Banking",
-      "targetCustomer": "Mainland SMEs expanding overseas.",
-      "title": "BEA introduces OneBiz for SME cross-border payments",
-      "summary": "On 11 December 2026 at BEA Fintech Day in Qianhai, Bank of East Asia introduced OneBiz, a one-stop cross-border payment application for SMEs expanding overseas.",
-      "keyPoint": "OneBiz targets Mainland SMEs that need cross-border payments without building a full overseas banking stack. It was launched at BEA Fintech Day 2026 in Qianhai alongside BEA’s wider fintech collaboration message.",
-      "customerMeaning": "Mainland SME owners expanding overseas get a packaged cross-border payment entry point from a local bank.",
-      "bankImplication": "Local-bank packaging of cross-border payments is competing for the same China-based SME segment Business Banking wants.",
+      "targetCustomer": "SMEs in the Chinese Mainland expanding overseas, including those with an associated Hong Kong entity.",
+      "title": "BEA introduces OneBiz, a BEA China mobile app for mainland SME cross-border banking",
+      "summary": "On 11 December 2026 at BEA Fintech Day in Qianhai, Bank of East Asia introduced OneBiz, a mobile app for one-stop cross-border payments for SMEs expanding overseas. BEA's later release on 28 December 2026 says OneBiz was developed by BEA China for mainland SMEs. The app brings multi-entity account oversight, asset enquiries, international remittances and FX management into one mobile platform. A mainland enterprise can apply to open an account online, and can connect to BEA account-opening applications for its associated Hong Kong entity. BEA said it has laid the groundwork for interoperability between BEA China's OneBiz and BEA's Hong Kong service suite.",
+      "keyPoint": "OneBiz is a BEA China mobile app for mainland SMEs. It covers multi-entity accounts, remittances and FX, and can connect to BEA account opening for an associated Hong Kong entity. BEA describes interoperability with its Hong Kong services as groundwork, not as a live single view of accounts in both places.",
+      "customerMeaning": "Mainland SMEs expanding overseas get a BEA China mobile app for multi-entity account oversight, asset enquiries, international remittances and FX management. They can also connect to BEA account-opening applications for an associated Hong Kong entity. The public releases do not say they can already manage BEA China and BEA Hong Kong accounts together in one live view.",
+      "bankImplication": "OneBiz is a cross-border SME app from BEA China, with a route to BEA account opening for an associated Hong Kong entity and prepared interoperability with BEA's Hong Kong services.",
       "sourceUrl": "https://www.hkbea.com/pdf/en/about-bea/new-release/2026/20261211en.pdf",
       "sourceName": "Bank of East Asia press release",
       "sourceQuality": "Official bank announcement",
-      "highlight": "BEA packaged cross-border payments for Mainland SMEs expanding overseas under OneBiz.",
+      "highlight": "OneBiz is a BEA China mobile app for mainland SMEs. Its Hong Kong link is account opening for an associated Hong Kong entity, plus groundwork for interoperability between BEA China's OneBiz and BEA's Hong Kong services.",
       "keyPoints": [
-        "OneBiz is positioned as a **one-stop cross-border payment** application for SMEs expanding overseas.",
-        "It was introduced at **BEA Fintech Day 2026** in Qianhai.",
-        "The target segment is **Mainland SMEs** going overseas."
+        "OneBiz was developed by **BEA China** and uses the Group's **OneBank** synergies for mainland SMEs expanding overseas.",
+        "The app combines **multi-entity account oversight**, **asset enquiries**, **international remittances** and **FX management**.",
+        "A mainland enterprise can submit an **online account-opening application**, and can connect to **BEA account-opening applications for its associated Hong Kong entity**.",
+        "BEA said it has **laid the groundwork for interoperability** between BEA China's OneBiz and its Hong Kong service suite. The release does not say customers can already see and operate BEA China and BEA Hong Kong accounts in one live view."
       ],
-      "rankScore": 7
+      "rankScore": 7,
+      "additionalSources": [
+        {
+          "name": "Bank of East Asia press release, 28 December 2026",
+          "url": "https://www.hkbea.com/pdf/en/about-bea/new-release/2026/20261228en.pdf"
+        }
+      ]
     },
     {
       "id": "2026-12-14-airwallex-december",
