@@ -1277,30 +1277,6 @@
       "rankScore": 23
     },
     {
-      "id": "2026-12-07-hkma-rmb-liquidity",
-      "announcementDate": "2026-12-07",
-      "weekOf": "2026-12-07",
-      "entity": "Hong Kong Monetary Authority",
-      "competitorType": "Official authority",
-      "area": "Offshore Banking",
-      "targetCustomer": "Authorized institutions active in the offshore RMB market; indirect benefit for SME CNH users.",
-      "title": "HKMA introduces Offshore RMB 7-day Liquidity Tender Facility",
-      "summary": "On 7 December 2026 the HKMA introduced an Offshore RMB 7-day Liquidity Tender Facility to provide RMB liquidity to authorized institutions through routine tenders.",
-      "keyPoint": "The facility offers a routine CNH liquidity channel for AIs. Tenders were scheduled to begin from 23 December 2026. Stronger offshore RMB plumbing supports CNH products used by corporate and SME customers.",
-      "customerMeaning": "SME and corporate users of offshore RMB should benefit indirectly from more stable CNH liquidity conditions.",
-      "bankImplication": "Offshore Banking CNH trade and treasury products sit on this market plumbing.",
-      "sourceUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/",
-      "sourceName": "HKMA press release",
-      "sourceQuality": "Official authority",
-      "highlight": "A new routine CNH liquidity tender underpins offshore RMB products for corporate and SME customers.",
-      "keyPoints": [
-        "The facility offers a **routine CNH liquidity channel** for authorized institutions.",
-        "Tenders were scheduled to begin from **23 December 2026**.",
-        "Stronger offshore RMB plumbing supports CNH products used by corporate and SME customers."
-      ],
-      "rankScore": 24
-    },
-    {
       "id": "2026-12-11-bea-fintech-onebiz",
       "announcementDate": "2026-12-11",
       "weekOf": "2026-12-07",
@@ -2011,7 +1987,7 @@
       "The only confirmed move this week is the Government’s cybersecurity measures, including **free AI security scans for high-risk SME systems**."
     ],
     "week:2026-12-07": [
-      "Both moves support **cross-border SME banking**: the HKMA offshore RMB liquidity facility, and Bank of East Asia’s OneBiz cross-border payments for SMEs expanding overseas."
+      "The week’s only confirmed move is Bank of East Asia’s **OneBiz** cross-border payments for SMEs expanding overseas."
     ],
     "week:2026-12-14": [
       "Both moves expand **local-currency cross-border payments**: Airwallex added **local Latin American payment rails** and real-time Spend budgets, while Aspire brought **local MYR, IDR, PHP and VND accounts** to Hong Kong businesses for collections and payouts in Southeast Asia."
@@ -2041,7 +2017,7 @@
       "November spans **agentic finance policy** (Project SAGE), **offshore trade payments** (XTransfer–BOCHK), a **multi-currency business card** (Currenxie), **ERP sync** (DualEntry–Airwallex) and **cybersecurity** measures for SMEs."
     ],
     "month:2026-12": [
-      "December combines **cross-border SME banking** (OneBiz, CNH liquidity, Airwallex LATAM rails, Aspire local Southeast Asian currency accounts for Hong Kong businesses, and GBA validation) with **ERP-link security** risk."
+      "December combines **cross-border SME banking** (OneBiz, Airwallex LATAM rails, Aspire local Southeast Asian currency accounts for Hong Kong businesses, and GBA validation) with **ERP-link security** risk."
     ],
     "all": [
       "Across 2026, **CDI / CargoX** and the Greater Bay Area validation linkage dominate Data & Applied insights, joined by PAObank's Port Community System pilot.",
