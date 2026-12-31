@@ -1830,6 +1830,14 @@ window.__SME_INSIGHT_DATA__ = {
     });
   };
   fillSelect($("f-area"), areas);
+  [...$("f-area").options].forEach((o) => { if (o.value) o.className = areaClass(o.value); });
+  const paintAreaSelect = () => {
+    const el = $("f-area");
+    el.classList.remove("area-connected", "area-offshore", "area-smart", "area-data", "area-chat");
+    if (el.value) el.classList.add(areaClass(el.value));
+  };
+  $("f-area").addEventListener("change", paintAreaSelect);
+  paintAreaSelect();
   fillSelect($("f-type"), types);
   fillSelect($("f-entity"), entities);
   // top-month filled below with month names such as Dec 2026
@@ -2025,7 +2033,7 @@ window.__SME_INSIGHT_DATA__ = {
     const box = $(containerId);
     meta.areas.forEach((area) => {
       const label = document.createElement("label");
-      label.className = "area-pick";
+      label.className = "area-pick " + areaClass(area);
       const input = document.createElement("input");
       input.type = "checkbox";
       input.value = area;
