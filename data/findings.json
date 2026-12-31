@@ -1488,171 +1488,468 @@
     }
   ],
   "commercialisation": {
-    "sectionTitle": "Top market exposure",
-    "periodLabel": "1 Jan – 27 Dec 2026",
-    "competitors": [
+    "sectionTitle": "Commercialisation activity",
+    "intro": "Confirmed promotion of in-scope SME and business propositions in public sources, grouped into paid promotion (paid digital ads, paid LinkedIn ads and outdoor) and organic posts on official LinkedIn company pages. A company-page post is weaker evidence of media investment than a paid ad or an outdoor campaign. Posts on a bank or fintech's own website, blog, newsroom or product page are not treated as promotion. Account-opening ads are excluded. Items are listed by date and are not ranked by spend.",
+    "paidIntro": "Paid ads and outdoor campaigns confirmed in public ad libraries or trade media.",
+    "organicIntro": "Organic posts on official LinkedIn company pages. These are not paid ads.",
+    "emptyMessage": "No confirmed promotion channel found in public sources for this selection.",
+    "listedNote": "The public LinkedIn ad page did not show a run date. This item is included only when the selected period contains 31 Dec 2026.",
+    "coverageNote": "Coverage note: Google Ads Transparency Center returned a CAPTCHA, so search, Display and YouTube ads were not checked. No public source confirmed a 2026 TV commercial or spend for a specific in-scope SME proposition. LinkedIn company pages show only recent posts. Absence from this tab is not proof that a competitor never advertised. WeChat and Xiaohongshu remain deferred.",
+    "compiledOn": "2026-12-31",
+    "paid": [
       {
+        "id": "exp-paid-airwallex-visa-card",
         "entity": "Airwallex",
         "competitorType": "Fintech",
-        "estimateLevel": "Moderate to heavy (estimate)",
-        "channels": [
-          {
-            "name": "May product release blog on the Airwallex Hong Kong site",
-            "url": "https://www.airwallex.com/hk/blog/new-at-airwallex-may-edition-2026",
-            "date": "2026-05-06"
-          },
-          {
-            "name": "July product release blog on the Airwallex Hong Kong site",
-            "url": "https://www.airwallex.com/en-hk/blog/new-at-airwallex-july-edition-2026",
-            "date": "2026-07-14"
-          },
-          {
-            "name": "September product release blog on the Airwallex Hong Kong site",
-            "url": "https://www.airwallex.com/en-hk/blog/new-at-airwallex-september-edition-2026",
-            "date": "2026-09-08"
-          },
-          {
-            "name": "December product release blog on the Airwallex Hong Kong site",
-            "url": "https://www.airwallex.com/en-hk/blog/new-at-airwallex-december-edition-2026",
-            "date": "2026-12-14"
-          },
-          {
-            "name": "AI Campaign welcome offer, with fee waivers and a card FX waiver",
-            "url": "https://www.airwallex.com/en-hk/terms/2026-ai-rewards"
-          }
+        "date": "2026-06-16",
+        "dateLabel": "Started 16 Jun 2026; still listed 31 Dec 2026",
+        "filterDates": [
+          "2026-06-16"
         ],
+        "channel": "Meta ads (Facebook and Instagram)",
+        "promoted": "Company Visa card for SMEs expanding overseas, with 0% overseas transaction fee, spending limits and real-time sync to accounting software.",
+        "targetCustomer": "SMEs, stated in the ad",
         "areas": [
           "Offshore Banking",
           "Connected Banking"
         ],
-        "rankScore": 1
-      },
-      {
-        "entity": "DBS Hong Kong",
-        "competitorType": "Singaporean Banks",
-        "estimateLevel": "Moderate (estimate)",
-        "channels": [
+        "sources": [
           {
-            "name": "DBS newsroom announcement on Gen AI / agentic Joy",
-            "url": "https://www.dbs.com/newsroom/DBS_Hong_Kong_Gen_AI_enabled_virtual_assistants_reach_over_1_million_customers_and_go_agentic_EN",
-            "date": "2026-09-25"
-          },
-          {
-            "name": "DBS Joy product page for SME banking",
-            "url": "https://www.dbs.com.hk/sme/dbsjoy.page"
+            "label": "Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?id=974934601827737"
           }
         ],
-        "areas": [
-          "Conversational banking"
-        ],
-        "rankScore": 2
+        "activeThrough": "2026-12-31"
       },
       {
-        "entity": "HSBC Hong Kong",
-        "competitorType": "International Bank",
-        "estimateLevel": "Moderate (estimate)",
-        "channels": [
-          {
-            "name": "HSBC Hong Kong newsroom CDI cargo-data partnership release",
-            "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-expands-data-partnerships-through-cdi-to-support-hong-kong-smes-expanding-overseas",
-            "date": "2026-10-05"
-          },
-          {
-            "name": "HSBC Hong Kong newsroom HSBCnio launch release",
-            "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-launches-new-ai-enabled-solution-to-transform-transaction-banking",
-            "date": "2026-10-26"
-          }
+        "id": "exp-paid-airwallex-checkout",
+        "entity": "Airwallex",
+        "competitorType": "Fintech",
+        "date": "2026-07-10",
+        "dateLabel": "Started 10 Jul 2026; still listed 31 Dec 2026",
+        "filterDates": [
+          "2026-07-10"
         ],
+        "channel": "Meta ads (Facebook and Instagram)",
+        "promoted": "Online checkout accepting AlipayHK, FPS, Apple Pay and Google Pay, with same-currency settlement into multi-currency accounts and transaction data syncing to Xero or QuickBooks.",
+        "targetCustomer": "Online merchants and businesses",
         "areas": [
-          "Data & Applied insights",
           "Connected Banking"
         ],
-        "rankScore": 3
-      },
-      {
-        "entity": "Bank of East Asia",
-        "competitorType": "Local Bank",
-        "estimateLevel": "Moderate (estimate)",
-        "channels": [
+        "sources": [
           {
-            "name": "BEA Fintech Day 2026 in Qianhai, where OneBiz was introduced",
-            "url": "https://www.hkbea.com/pdf/en/about-bea/new-release/2026/20261211en.pdf",
-            "date": "2026-12-11"
+            "label": "Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?id=4369432120036883"
           }
         ],
-        "areas": [
-          "Offshore Banking"
-        ],
-        "rankScore": 4
+        "activeThrough": "2026-12-31"
       },
       {
-        "entity": "XTransfer",
+        "id": "exp-paid-aspire-outdoor",
+        "entity": "Aspire",
         "competitorType": "Fintech",
-        "estimateLevel": "Moderate (estimate)",
-        "channels": [
-          {
-            "name": "Hong Kong FinTech Week booth signing with Bank of China (Hong Kong)",
-            "url": "https://www.xtransfer.com/newsroom/xtransfer-and-bank-of-china-hong-kong-announce-partnership-at-hong-kong-fintech-week",
-            "date": "2026-11-02"
-          }
+        "date": "2026-07-23",
+        "dateLabel": "23 Jul 2026 (article date)",
+        "filterDates": [
+          "2026-07-23"
         ],
+        "channel": "Outdoor: trams, buses, more than 20 MTR stations and digital billboards in Hong Kong",
+        "promoted": "Out-of-home campaign with the line \"0% fees. Make every dollar count.\" Marketing-Interactive reports that the campaign highlights 0% fees on FPS transfers for businesses.",
+        "targetCustomer": "Startups and SMEs, as described by Marketing-Interactive",
         "areas": [
           "Offshore Banking"
         ],
-        "rankScore": 5
+        "note": "A business fee message rather than a named multi-currency account launch. Shown under Offshore Banking as the closest area.",
+        "sources": [
+          {
+            "label": "Marketing-Interactive",
+            "url": "https://www.marketing-interactive.com/aspire-launches-food-inspired-ooh-campaign-in-hk"
+          }
+        ]
       },
       {
-        "entity": "Shanghai Commercial Bank",
-        "competitorType": "Local Bank",
-        "estimateLevel": "Light to moderate (estimate)",
-        "channels": [
+        "id": "exp-paid-airwallex-pos",
+        "entity": "Airwallex",
+        "competitorType": "Fintech",
+        "date": "2026-09-21",
+        "dateLabel": "Started 21 Sep 2026; related versions started 5 Nov and 30 Nov 2026; still listed 31 Dec 2026",
+        "filterDates": [
+          "2026-09-21"
+        ],
+        "channel": "Meta ads (Facebook and Instagram)",
+        "promoted": "POS for online and in-store checkout, with an API connection to existing OMS and ERP systems.",
+        "targetCustomer": "Merchants, including businesses opening a physical store",
+        "areas": [
+          "Connected Banking"
+        ],
+        "sources": [
           {
-            "name": "Official press release and branch photography for West Point Branch robotic safe deposit boxes",
-            "url": "https://www.shacombank.com.hk/eng/about/press/images/press_20260727_wp.pdf",
-            "date": "2026-07-27"
+            "label": "Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?id=1143297918033558"
           }
         ],
-        "areas": [
-          "Smart Branch"
-        ],
-        "rankScore": 6
+        "activeThrough": "2026-12-31"
       },
       {
-        "entity": "Dah Sing Bank",
-        "competitorType": "Local Bank",
-        "estimateLevel": "Light to moderate (estimate)",
-        "channels": [
+        "id": "exp-paid-airwallex-business-account",
+        "entity": "Airwallex",
+        "competitorType": "Fintech",
+        "date": "2026-11-09",
+        "dateLabel": "Started 9 Nov 2026; still listed 31 Dec 2026",
+        "filterDates": [
+          "2026-11-09"
+        ],
+        "channel": "Meta ads (Facebook and Instagram)",
+        "promoted": "Business account with no account-opening fee and no monthly fee, offering global collection and payment, a multi-currency Visa card and expense management.",
+        "targetCustomer": "Businesses expanding overseas",
+        "areas": [
+          "Offshore Banking"
+        ],
+        "sources": [
           {
-            "name": "Dah Sing Bank press release on the 328 Business Banking upgrade and Business Multi-Currency Mastercard Debit Card",
-            "url": "https://www.dahsing.com/pdf/marcom/pressrelease20260122e.pdf",
-            "date": "2026-01-22"
+            "label": "Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?id=1130052739615690"
+          }
+        ],
+        "activeThrough": "2026-12-31"
+      },
+      {
+        "id": "exp-paid-currenxie-meta",
+        "entity": "Currenxie",
+        "competitorType": "Fintech",
+        "date": "2026-12-16",
+        "dateLabel": "Started 16 Dec 2026; still listed 31 Dec 2026",
+        "filterDates": [
+          "2026-12-16"
+        ],
+        "channel": "Meta ads (Facebook, Instagram, Audience Network, WhatsApp and Threads)",
+        "promoted": "Paying business partners in local currencies, to reduce hidden FX costs and protect margins with transparent multi-currency payments.",
+        "targetCustomer": "Businesses",
+        "areas": [
+          "Offshore Banking"
+        ],
+        "sources": [
+          {
+            "label": "Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?id=1043739115450117"
+          }
+        ],
+        "activeThrough": "2026-12-31"
+      },
+      {
+        "id": "exp-paid-aspire-13-currency-card",
+        "entity": "Aspire",
+        "competitorType": "Fintech",
+        "date": "2026-12-17",
+        "dateLabel": "Started 17 Dec 2026; a related Chinese-language creative started 16 Dec 2026; still listed 31 Dec 2026",
+        "filterDates": [
+          "2026-12-16",
+          "2026-12-17"
+        ],
+        "channel": "Meta ads (Instagram; Facebook and Instagram on related creatives)",
+        "promoted": "Company card that spends directly from 13 currencies, with 0 fees when paying in CNY.",
+        "targetCustomer": "Businesses (Aspire Hong Kong)",
+        "areas": [
+          "Offshore Banking"
+        ],
+        "sources": [
+          {
+            "label": "Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?id=3254147048113264"
           },
           {
-            "name": "Asian Banking & Finance exclusive interview on the 328 Business Banking revamp",
-            "url": "https://asianbankingandfinance.net/financial-technology/exclusive/dah-sing-revamps-banking-platform-smes",
-            "date": "2026-03-09"
+            "label": "Meta Ad Library, Chinese-language creative",
+            "url": "https://www.facebook.com/ads/library/?id=1822146808892291"
           }
         ],
+        "activeThrough": "2026-12-31"
+      },
+      {
+        "id": "exp-paid-aspire-hkd-sgd",
+        "entity": "Aspire",
+        "competitorType": "Fintech",
+        "date": "2026-12-17",
+        "dateLabel": "Started 17 Dec 2026; still listed 31 Dec 2026",
+        "filterDates": [
+          "2026-12-17"
+        ],
+        "channel": "Meta ad (Instagram)",
+        "promoted": "Limited-time offer pricing HKD to SGD conversion at 0.18%.",
+        "targetCustomer": "Businesses (Aspire Hong Kong)",
         "areas": [
           "Offshore Banking"
         ],
-        "rankScore": 7
-      },
-      {
-        "entity": "Ping An Digital Bank (PAObank)",
-        "competitorType": "Virtual Bank",
-        "estimateLevel": "Light (estimate)",
-        "channels": [
+        "sources": [
           {
-            "name": "PAObank press release on its Port Community System pilot",
-            "url": "https://www.pingandb.com/asset/pdf/PAObank_PCS_PR_EN.pdf?v=04688ff",
-            "date": "2026-01-19"
+            "label": "Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?id=1796889974942112"
           }
         ],
-        "areas": [
-          "Data & Applied insights"
+        "activeThrough": "2026-12-31"
+      },
+      {
+        "id": "exp-paid-airwallex-linkedin-xero",
+        "entity": "Airwallex",
+        "competitorType": "Fintech",
+        "date": "2026-12-31",
+        "dateLabel": "Listed 31 Dec 2026; run date not shown",
+        "filterDates": [
+          "2026-12-31"
         ],
-        "rankScore": 8
+        "listedNoRunDate": true,
+        "channel": "LinkedIn ad (returned with the country filter set to Hong Kong)",
+        "promoted": "Payments approved in Airwallex sync automatically to Xero, citing the customer HipVan.",
+        "targetCustomer": "Finance teams and businesses",
+        "areas": [
+          "Connected Banking"
+        ],
+        "sources": [
+          {
+            "label": "LinkedIn Ad Library",
+            "url": "https://www.linkedin.com/ad-library/detail/1359932216"
+          }
+        ]
+      },
+      {
+        "id": "exp-paid-aspire-linkedin",
+        "entity": "Aspire",
+        "competitorType": "Fintech",
+        "date": "2026-12-31",
+        "dateLabel": "Listed 31 Dec 2026; run date not shown",
+        "filterDates": [
+          "2026-12-31"
+        ],
+        "listedNoRunDate": true,
+        "channel": "LinkedIn ads (returned with the country filter set to Hong Kong)",
+        "promoted": "13-currency card with 0 fees when paying in CNY, and related offshore messages: USD to HKD conversion under 0.25%, 8 new currency accounts to collect, hold and pay globally, and marketplace collection in USD, EUR or RMB.",
+        "targetCustomer": "Businesses and Hong Kong businesses",
+        "areas": [
+          "Offshore Banking"
+        ],
+        "sources": [
+          {
+            "label": "LinkedIn Ad Library, 13-currency card",
+            "url": "https://www.linkedin.com/ad-library/detail/1666005926"
+          },
+          {
+            "label": "LinkedIn Ad Library, USD to HKD under 0.25%",
+            "url": "https://www.linkedin.com/ad-library/detail/1666033746"
+          },
+          {
+            "label": "LinkedIn Ad Library, 8 new currency accounts",
+            "url": "https://www.linkedin.com/ad-library/detail/1576292456"
+          },
+          {
+            "label": "LinkedIn Ad Library, marketplace collection",
+            "url": "https://www.linkedin.com/ad-library/detail/1666053446"
+          }
+        ]
+      },
+      {
+        "id": "exp-paid-currenxie-linkedin",
+        "entity": "Currenxie",
+        "competitorType": "Fintech",
+        "date": "2026-12-31",
+        "dateLabel": "Listed 31 Dec 2026; run date not shown",
+        "filterDates": [
+          "2026-12-31"
+        ],
+        "listedNoRunDate": true,
+        "channel": "LinkedIn ad (returned with the country filter set to Hong Kong)",
+        "promoted": "Paying business partners in local currencies, to reduce hidden FX costs with transparent multi-currency payments.",
+        "targetCustomer": "Businesses",
+        "areas": [
+          "Offshore Banking"
+        ],
+        "sources": [
+          {
+            "label": "LinkedIn Ad Library",
+            "url": "https://www.linkedin.com/ad-library/detail/1597373856"
+          }
+        ]
+      },
+      {
+        "id": "exp-paid-hsbc-hsbcnio-linkedin",
+        "entity": "HSBC Hong Kong",
+        "competitorType": "International Bank",
+        "date": "2026-12-31",
+        "dateLabel": "Listed 31 Dec 2026; run date not shown",
+        "filterDates": [
+          "2026-12-31"
+        ],
+        "listedNoRunDate": true,
+        "channel": "LinkedIn video ads by HSBC Corporate and Institutional Banking (returned with the country filter set to Hong Kong)",
+        "promoted": "HSBCnio: one connected digital experience bringing together interactive channels, embedded banking and AI interfaces.",
+        "targetCustomer": "Corporate and institutional clients, based on the advertiser name",
+        "areas": [
+          "Connected Banking"
+        ],
+        "sources": [
+          {
+            "label": "LinkedIn Ad Library",
+            "url": "https://www.linkedin.com/ad-library/detail/1657995844"
+          }
+        ]
+      }
+    ],
+    "organicLinkedIn": [
+      {
+        "id": "exp-org-currenxie-local-rails",
+        "entity": "Currenxie",
+        "competitorType": "Fintech",
+        "date": "2026-10-22",
+        "dateLabel": "22 Oct 2026",
+        "filterDates": [
+          "2026-10-22"
+        ],
+        "channel": "Official LinkedIn company page (organic post)",
+        "promoted": "Local payment rails instead of SWIFT for SME cross-border payments.",
+        "targetCustomer": "SMEs, stated in the post",
+        "areas": [
+          "Offshore Banking"
+        ],
+        "sources": [
+          {
+            "label": "LinkedIn post",
+            "url": "https://www.linkedin.com/posts/currenxie_crossborderpayments-payments-smes-activity-7519035069513056257-dkOf"
+          }
+        ]
+      },
+      {
+        "id": "exp-org-currenxie-global-accounts",
+        "entity": "Currenxie",
+        "competitorType": "Fintech",
+        "date": "2026-11-27",
+        "dateLabel": "27 Nov 2026",
+        "filterDates": [
+          "2026-11-27"
+        ],
+        "channel": "Official LinkedIn company page (organic post)",
+        "promoted": "Global Accounts: one place to collect, hold, convert and pay.",
+        "targetCustomer": "Small businesses selling internationally",
+        "areas": [
+          "Offshore Banking"
+        ],
+        "sources": [
+          {
+            "label": "LinkedIn post",
+            "url": "https://www.linkedin.com/posts/currenxie_moving-money-this-black-friday-shouldnt-activity-7531990918426587136-zTzc"
+          }
+        ]
+      },
+      {
+        "id": "exp-org-aspire-aspirebooks",
+        "entity": "Aspire",
+        "competitorType": "Fintech",
+        "date": "2026-12-11",
+        "dateLabel": "11 Dec 2026",
+        "filterDates": [
+          "2026-12-11"
+        ],
+        "channel": "Official LinkedIn company page (organic post)",
+        "promoted": "AspireBooks, accounting software built into the Aspire account, with an AI agent that matches transactions, including from external banks, to bills and invoices.",
+        "targetCustomer": "Business finance teams",
+        "areas": [
+          "Connected Banking"
+        ],
+        "note": "The same post says the new IDR, PHP, MYR and VND accounts are for Singapore businesses. That sentence is not treated as a Hong Kong launch.",
+        "sources": [
+          {
+            "label": "LinkedIn post",
+            "url": "https://www.linkedin.com/posts/aspireapp-global_welcome-to-episode-2-of-aspire-monthly-release-activity-7537051750026014721-kRE9"
+          }
+        ]
+      },
+      {
+        "id": "exp-org-aspire-1212",
+        "entity": "Aspire",
+        "competitorType": "Fintech",
+        "date": "2026-12-11",
+        "dateLabel": "11 Dec 2026",
+        "filterDates": [
+          "2026-12-11"
+        ],
+        "channel": "Official LinkedIn company page (organic post)",
+        "promoted": "12.12 offer: new Hong Kong customers receive 2 months of Premium free, including better FX rates, higher cashback and tools to run a business across currencies.",
+        "targetCustomer": "Hong Kong founders and new customers",
+        "areas": [
+          "Offshore Banking"
+        ],
+        "sources": [
+          {
+            "label": "LinkedIn post",
+            "url": "https://www.linkedin.com/posts/aspireapp-global_good-timing-is-half-the-game-for-1212-activity-7537116323890388993-1cBB"
+          }
+        ]
+      },
+      {
+        "id": "exp-org-wise-ai",
+        "entity": "Wise",
+        "competitorType": "Fintech",
+        "date": "2026-12-16",
+        "dateLabel": "16 Dec 2026",
+        "filterDates": [
+          "2026-12-16"
+        ],
+        "channel": "Official LinkedIn company page (organic post)",
+        "promoted": "Wise for AI, the Wise MCP server that connects a Wise account to ChatGPT or Claude in read-only mode.",
+        "targetCustomer": "Personal and business customers. The post covers both personal and business accounts.",
+        "areas": [
+          "Connected Banking"
+        ],
+        "sources": [
+          {
+            "label": "LinkedIn post",
+            "url": "https://www.linkedin.com/posts/wiseaccount_wisebusiness-mcp-ai-activity-7538975011030601729-suxS"
+          }
+        ]
+      },
+      {
+        "id": "exp-org-wise-12-days",
+        "entity": "Wise",
+        "competitorType": "Fintech",
+        "date": "2026-12-11",
+        "dateLabel": "December 2026 (posts on 11, 14, 17 and 21 Dec 2026)",
+        "filterDates": [
+          "2026-12-11",
+          "2026-12-14",
+          "2026-12-17",
+          "2026-12-21"
+        ],
+        "channel": "Official LinkedIn company page (organic posts)",
+        "promoted": "\"12 Days of Getting Paid\" series for Wise Business: invoices, payment links, QR codes, local account details and receiving money in 22+ currencies.",
+        "targetCustomer": "Business customers",
+        "areas": [
+          "Offshore Banking"
+        ],
+        "sources": [
+          {
+            "label": "LinkedIn post",
+            "url": "https://www.linkedin.com/posts/wiseaccount_chasing-overdue-invoices-is-nobodys-idea-activity-7537163673421729792-1c1I"
+          }
+        ]
+      },
+      {
+        "id": "exp-org-airwallex-customer-story",
+        "entity": "Airwallex",
+        "competitorType": "Fintech",
+        "date": "2026-12-22",
+        "dateLabel": "22 Dec 2026",
+        "filterDates": [
+          "2026-12-22"
+        ],
+        "channel": "Official LinkedIn company page (organic post)",
+        "promoted": "Customer story: Airwallex Business Accounts used by ARNGENCY for international payouts.",
+        "targetCustomer": "Businesses making international payouts. The story is US-based, not Hong Kong-specific.",
+        "areas": [
+          "Offshore Banking"
+        ],
+        "sources": [
+          {
+            "label": "LinkedIn post",
+            "url": "https://www.linkedin.com/posts/airwallex_arngency-airwallex-customer-success-story-activity-7540823547011612672-UV8c"
+          }
+        ]
       }
     ],
     "customerFeedback": [],
@@ -1660,7 +1957,6 @@
       "WeChat",
       "Xiaohongshu"
     ],
-    "notes": "Actual media spend is not public. Intensity levels are estimates from the channels used. Pure branding promotions are excluded.",
     "excludedBranding": [
       {
         "entity": "Bank of China (Hong Kong)",

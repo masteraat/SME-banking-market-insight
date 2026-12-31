@@ -305,3 +305,28 @@ footer {
 .header-areas { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .header-areas .chip { opacity: 1; }
 .header-areas-note { margin-left: 4px; }
+
+/* Top market exposure: confirmed promotion items */
+.exposure-group { margin: 18px 0 8px; }
+.exposure-group-title { margin: 0 0 4px; font-size: 1.05rem; }
+.exposure-count {
+  display: inline-block; min-width: 1.6em; padding: 0 7px; margin-left: 4px;
+  border-radius: 999px; background: var(--chip); color: var(--muted);
+  font-size: .8rem; text-align: center; vertical-align: middle;
+}
+.exposure-list { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.exposure-item { margin: 0; }
+.exposure-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.exposure-head h4 { margin: 0; font-size: 1rem; }
+.exposure-type { font-size: .8rem; color: var(--muted); }
+.exposure-date { margin-left: auto; font-size: .8rem; color: var(--ink); font-weight: 600; text-align: right; }
+.exposure-fields { display: grid; grid-template-columns: 130px 1fr; gap: 6px 12px; margin: 6px 0 0; font-size: .92rem; }
+.exposure-fields dt { color: var(--muted); font-weight: 600; }
+.exposure-fields dd { margin: 0; }
+.exposure-note { margin: 10px 0 0; font-size: .84rem; color: var(--muted); }
+.exposure-coverage { margin-top: 18px; }
+@media (max-width: 640px) {
+  .exposure-fields { grid-template-columns: 1fr; gap: 2px 0; }
+  .exposure-fields dd { margin-bottom: 6px; }
+  .exposure-date { margin-left: 0; text-align: left; }
+}
