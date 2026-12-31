@@ -1,7 +1,7 @@
 /* Auto-embedded snapshot of findings.json for file:// opens */
 window.__SME_INSIGHT_DATA__ = {
   "meta": {
-    "generatedAt": "2026-12-30T18:00:00+08:00",
+    "generatedAt": "2026-12-31T10:00:59+08:00",
     "timezone": "Asia/Hong_Kong",
     "title": "SME Banking Market Insight — Hong Kong",
     "owner": "Aaron Tses / Business Banking",
@@ -554,7 +554,10 @@ window.__SME_INSIGHT_DATA__ = {
         "end": "2026-09-06"
       },
       "gaps": [
-        "No confirmed findings in this week."
+        "No confirmed Offshore Banking announcements in this week.",
+        "No confirmed Smart Branch capability that improves the in-branch customer experience in this week.",
+        "No confirmed Data & Applied insights announcements in this week.",
+        "No confirmed Conversational banking announcements in this week."
       ]
     },
     {
@@ -784,7 +787,7 @@ window.__SME_INSIGHT_DATA__ = {
         "The Data pillar aims to raise trade-finance availability for SMEs by integrating government cargo and trade data into bank credit assessment.",
         "The HKMA will take the roadmap forward through **pilot trials** with public and private partners."
       ],
-      "rankScore": 16
+      "rankScore": 19
     },
     {
       "id": "2026-01-19-paobank-pcs-pilot",
@@ -809,7 +812,7 @@ window.__SME_INSIGHT_DATA__ = {
         "PAObank describes itself as the **first digital bank** to participate in the Commercial Data Interchange initiative.",
         "PAObank was invited to the PCS Rollout Ceremony on 16 January 2026; the press release is dated 19 January 2026."
       ],
-      "rankScore": 17
+      "rankScore": 20
     },
     {
       "id": "2026-01-22-dah-sing-328-multicurrency-card",
@@ -840,7 +843,32 @@ window.__SME_INSIGHT_DATA__ = {
         "SMEs can set withdrawal and spending limits, and view expenses or download transaction records through the **Debit Card Hub** on 328 Business e-Banking or Mobile Banking.",
         "The upgraded **328 Business Banking** offers full online remote account opening, which the bank says can be completed in as little as two days, alongside 20 SME-dedicated 328 Business Banking Centres."
       ],
-      "rankScore": 14
+      "rankScore": 15
+    },
+    {
+      "id": "2026-01-22-aspire-local-cny-payouts",
+      "announcementDate": "2026-01-22",
+      "weekOf": "2026-01-19",
+      "entity": "Aspire",
+      "competitorType": "Fintech",
+      "area": "Offshore Banking",
+      "targetCustomer": "Hong Kong businesses / SMEs using Aspire, paying suppliers in mainland China or returning funds to their own accounts in China.",
+      "title": "Aspire launches local CNY payouts to China for Hong Kong businesses",
+      "summary": "On 22 January 2026 Aspire announced that it had launched local Chinese Yuan (CNY) payouts to China for businesses in Hong Kong, giving them a faster, simpler way to pay suppliers in mainland China or bring funds back into their own accounts. Aspire customers can send CNY directly to Chinese bank accounts via local rails, avoiding SWIFT transfers.",
+      "keyPoint": "Funds arrive the same day, with a 0.1% fee and transfer limits of up to CNY 350,000 per transfer. Suppliers receive funds directly in CNY. The feature is available to all Aspire customers in Hong Kong for supplier payments and returning funds to their own individual accounts in China. Support for CNY payments for services will be introduced in a future phase.",
+      "customerMeaning": "Hong Kong businesses can pay mainland Chinese suppliers, or move funds back to their own accounts in China, in CNY on the same day through local rails, at a stated 0.1% fee.",
+      "bankImplication": "Local-rail CNY payouts to mainland China, with same-day arrival and transparent low fees, are a cross-border payment option Hong Kong SMEs can compare. Review CNY payout speed and pricing for SME customers trading with mainland China.",
+      "sourceUrl": "https://aspireapp.com/en-hk/blog/aspire-launches-local-cny-payouts",
+      "sourceName": "Aspire Hong Kong blog",
+      "sourceQuality": "Official fintech announcement",
+      "highlight": "Aspire lets Hong Kong businesses send CNY directly to Chinese bank accounts via local rails, arriving the same day with a 0.1% fee.",
+      "keyPoints": [
+        "Aspire customers can send CNY **directly to Chinese bank accounts via local rails**, avoiding SWIFT transfers.",
+        "Funds arrive **the same day**, with a **0.1% fee** and transfer limits of up to CNY 350,000 per transfer.",
+        "Suppliers receive funds directly in CNY, and businesses can also return funds to their own or UBO's China account.",
+        "Available to all Aspire customers in Hong Kong for supplier payments and returning funds to their own individual accounts in China; CNY payments for services are planned for a future phase."
+      ],
+      "rankScore": 16
     },
     {
       "id": "2026-03-02-hkma-shanghai-mou",
@@ -864,7 +892,7 @@ window.__SME_INSIGHT_DATA__ = {
         "Trade-finance facilitation will be studied through cargo and trade data via **CDI and CargoX**.",
         "The aim is to help Shanghai connect to the international data ecosystem through Hong Kong."
       ],
-      "rankScore": 18
+      "rankScore": 21
     },
     {
       "id": "2026-05-06-airwallex-may",
@@ -888,7 +916,7 @@ window.__SME_INSIGHT_DATA__ = {
         "The **Spend API** can export card expenses, reimbursements, vendors, purchase orders and bills.",
         "Existing native links already cover Xero, QuickBooks and NetSuite."
       ],
-      "rankScore": 12
+      "rankScore": 13
     },
     {
       "id": "2026-05-07-hkma-cargox-pilot",
@@ -963,6 +991,32 @@ window.__SME_INSIGHT_DATA__ = {
       "rankScore": 9
     },
     {
+      "id": "2026-09-01-aspire-mcp",
+      "announcementDate": "2026-09-01",
+      "weekOf": "2026-08-31",
+      "entity": "Aspire",
+      "competitorType": "Fintech",
+      "area": "Connected Banking",
+      "targetCustomer": "Hong Kong businesses / SMEs using Aspire; Aspire MCP is available to admins and team members on Aspire accounts in all markets.",
+      "title": "Aspire September release notes: Aspire MCP connects accounts to AI assistants, and multi-currency cards launch in Hong Kong",
+      "summary": "On 1 September 2026 Aspire published its September release notes, headlined by Aspire MCP, which connects an Aspire account to Claude, ChatGPT, Cursor and other MCP-compatible assistants, with over 30 tools live at launch. The same release says multi-currency cards, Aspire Yield and Aspire Premium are now available in Hong Kong.",
+      "keyPoint": "Users can ask about their finances in plain English through an AI assistant. The tools cover accounts, transactions, cards, bills, claims, budgets and approvals. Controls include OAuth sign-in, existing Aspire permissions, admin controls, two-factor authentication for actions that move money, and a full audit log. Aspire cards in Hong Kong can spend in 13 currencies, including HKD, CNY and USD, directly from the balances held, with no conversion when the currency is held.",
+      "customerMeaning": "Finance teams can check spending, review bills awaiting approval or freeze a card from the AI assistant they already use, within their existing permissions. Hong Kong cardholders can spend in 13 currencies from balances they hold without conversion.",
+      "bankImplication": "AI-assistant access to business accounts through MCP is becoming a Connected Banking expectation, alongside Airwallex AgentOS. Multi-currency business cards that spend from held balances are also part of the comparison for Hong Kong SMEs.",
+      "sourceUrl": "https://aspireapp.com/en-sg/blog/aspire-release-notes-september-2026-aspire-mcp-and-more",
+      "sourceName": "Aspire release notes, September 2026",
+      "sourceQuality": "Official fintech announcement",
+      "highlight": "Aspire MCP connects an Aspire account to AI assistants such as Claude, ChatGPT and Cursor, with over 30 tools at launch.",
+      "keyPoints": [
+        "**Aspire MCP** connects an Aspire account to **Claude, ChatGPT, Cursor** and other MCP-compatible assistants, with **over 30 tools** live at launch.",
+        "The tools cover accounts, transactions, cards, bills, claims, budgets and approvals, and users can ask about their finances in plain English.",
+        "Controls include OAuth sign-in, existing Aspire permissions, admin controls, **two-factor authentication** for actions that move money, and a full audit log.",
+        "**Multi-currency cards** are now live in Hong Kong: Aspire cards can spend in **13 currencies**, including HKD, CNY and USD, directly from the balances held, with no conversion when the currency is held.",
+        "The same release says Aspire Yield and Aspire Premium are now available in Hong Kong."
+      ],
+      "rankScore": 12
+    },
+    {
       "id": "2026-09-08-airwallex-t0",
       "announcementDate": "2026-09-08",
       "weekOf": "2026-09-07",
@@ -985,7 +1039,7 @@ window.__SME_INSIGHT_DATA__ = {
         "It automatically categorises and reconciles transactions, and supports plain-language rule adjustments and automated book migration.",
         "It gives a live view of revenue, cash, burn and runway."
       ],
-      "rankScore": 13
+      "rankScore": 14
     },
     {
       "id": "2026-09-23-cncbi-payment-connect-merchant",
@@ -1142,7 +1196,7 @@ window.__SME_INSIGHT_DATA__ = {
         "XTransfer says it is the **first corporate partner** of BOCHK under this model.",
         "The package leans on BOCHK’s RMB clearing role and XTransfer’s B2B settlement network."
       ],
-      "rankScore": 15
+      "rankScore": 18
     },
     {
       "id": "2026-11-03-currenxie-global-visa-card",
@@ -1173,7 +1227,7 @@ window.__SME_INSIGHT_DATA__ = {
         "Currenxie states **0% FX or cross-border transaction fees**; if funds in the transaction currency are insufficient, the amount is converted from Hong Kong Dollars.",
         "Dated by the product help article's updated date of **3 November 2026**; the migration article was updated on 2 December 2026."
       ],
-      "rankScore": 19
+      "rankScore": 22
     },
     {
       "id": "2026-11-25-dualentry-airwallex",
@@ -1221,7 +1275,7 @@ window.__SME_INSIGHT_DATA__ = {
         "High-risk SME and NGO systems can receive a **free one-off AI security scan**.",
         "The announcement does not name ERP or accounting-software integrations."
       ],
-      "rankScore": 20
+      "rankScore": 23
     },
     {
       "id": "2026-12-07-hkma-rmb-liquidity",
@@ -1245,7 +1299,7 @@ window.__SME_INSIGHT_DATA__ = {
         "Tenders were scheduled to begin from **23 December 2026**.",
         "Stronger offshore RMB plumbing supports CNH products used by corporate and SME customers."
       ],
-      "rankScore": 21
+      "rankScore": 24
     },
     {
       "id": "2026-12-11-bea-fintech-onebiz",
@@ -1293,7 +1347,39 @@ window.__SME_INSIGHT_DATA__ = {
         "**LocalPayment rails** added across 11 Latin American markets.",
         "Spend budgets show planned and actual spend across entities and currencies **in real time**."
       ],
-      "rankScore": 22
+      "rankScore": 25
+    },
+    {
+      "id": "2026-12-16-aspire-hong-kong-sea-local-accounts",
+      "announcementDate": "2026-12-16",
+      "weekOf": "2026-12-14",
+      "entity": "Aspire",
+      "competitorType": "Fintech",
+      "area": "Offshore Banking",
+      "targetCustomer": "Aspire customers in Hong Kong who sell into Southeast Asia.",
+      "title": "Aspire brings local MYR, IDR, PHP and VND accounts to Hong Kong businesses",
+      "summary": "On 16 December 2026 Aspire announced in its November–December 2026 release notes that Hong Kong businesses can open local accounts in Malaysian ringgit (MYR), Indonesian rupiah (IDR), Philippine pesos (PHP) and Vietnamese dong (VND) to collect and pay out locally. An earlier FAQ in Aspire's release notes of 3 December 2026 had already stated that Hong Kong admin users can open these accounts.",
+      "keyPoint": "Hong Kong businesses can open local MYR, IDR, PHP and VND accounts. Customers in those markets pay them locally, without a SWIFT transfer. Businesses can also pay out locally in each currency, then convert SEA funds to USD or HKD. Cross-border payments are provided through Aspire's partners.",
+      "customerMeaning": "Hong Kong businesses selling into Southeast Asia can receive local payments from customers in Malaysia, Indonesia, the Philippines and Vietnam without a SWIFT transfer, make local payouts in those currencies, and convert the SEA funds into USD or HKD.",
+      "bankImplication": "Consider offering SME customers that sell into Southeast Asia local-currency collection and payout in MYR, IDR, PHP and VND, combined with conversion into HKD or USD. This could support collection, payment and foreign-exchange revenue, and help acquire businesses expanding across Southeast Asia through Hong Kong.",
+      "sourceUrl": "https://aspireapp.com/en-sg/blog/aspire-release-notes-nov-dec-2026-aspireprocure-and-more",
+      "sourceName": "Aspire release notes, Nov–Dec 2026 (16 December 2026)",
+      "sourceQuality": "Official fintech announcement",
+      "highlight": "Aspire lets Hong Kong businesses open local MYR, IDR, PHP and VND accounts to collect from customers in those markets without a SWIFT transfer and to pay out locally.",
+      "keyPoints": [
+        "Hong Kong businesses can open **local accounts in MYR, IDR, PHP and VND**.",
+        "Customers in those markets **pay locally, without a SWIFT transfer**.",
+        "Businesses can also **pay out locally in each currency**, then **convert SEA funds to USD or HKD**.",
+        "Cross-border payments are provided through **Aspire's partners**.",
+        "An **earlier official FAQ on 3 December 2026** stated that admin users in Hong Kong can open these accounts from the Cash section of the Aspire dashboard and convert collected balances into HKD, USD, EUR or GBP; activation is **subject to approval**. The headline currency-account launch on that earlier page was for Singapore."
+      ],
+      "rankScore": 17,
+      "additionalSources": [
+        {
+          "name": "Aspire release notes, October 2026 (3 December 2026), FAQ on Hong Kong businesses",
+          "url": "https://aspireapp.com/en-sg/blog/aspire-release-notes-october-2026-aspirebooks-and-more"
+        }
+      ]
     },
     {
       "id": "2026-12-23-hkma-dvp-gba",
@@ -1342,7 +1428,7 @@ window.__SME_INSIGHT_DATA__ = {
         "Direct links let ERP software send payments, check balances and reconcile without online banking.",
         "The report says hackers altered corporate software to send **unauthorised transfers**."
       ],
-      "rankScore": 23
+      "rankScore": 26
     }
   ],
   "topMoves": [
@@ -1590,13 +1676,13 @@ window.__SME_INSIGHT_DATA__ = {
     "title": "What the top moves have in common",
     "points": [
       "Across 2026, Data & Applied insights is dominated by CDI / CargoX: the January roadmap, May pilot with 21 banks, October Solution Day and HSBC's cargo-data partnerships, then the December Greater Bay Area validation linkage. PAObank's January Port Community System pilot also uses cargo data for SME trade finance.",
-      "Connected Banking is being defined by ERP and accounting sync (Airwallex Spend API / DualEntry, Airwallex T:0), by AI-agent and embedded access (Airwallex AgentOS, HSBC HSBCnio), and by the security risk of ERP links that send payments to banks.",
+      "Connected Banking is being defined by ERP and accounting sync (Airwallex Spend API / DualEntry, Airwallex T:0), by AI-agent and embedded access (Airwallex AgentOS, Aspire MCP, HSBC HSBCnio), and by the security risk of ERP links that send payments to banks.",
       "Conversational banking moved from product (DBS Joy agentic) to policy (HKMA Project SAGE)."
     ]
   },
   "periodSummaries": {
     "week:2026-01-19": [
-      "Three moves this week: the HKMA **Project CargoX Recommendation Report** and PAObank's **Port Community System pilot** both use cargo data for SME trade finance, and Dah Sing launched its **Business Multi-Currency Mastercard Debit Card** for SMEs."
+      "Four moves this week: the HKMA **Project CargoX Recommendation Report** and PAObank's **Port Community System pilot** both use cargo data for SME trade finance, while Dah Sing's **Business Multi-Currency Mastercard Debit Card** and Aspire's **local CNY payouts** to China support SME cross-border payments."
     ],
     "week:2026-03-02": [
       "The week’s only confirmed move is the **Shanghai–Hong Kong MoU** on digitised cargo trade and finance linked to CDI and CargoX."
@@ -1626,13 +1712,13 @@ window.__SME_INSIGHT_DATA__ = {
       "Both moves support **cross-border SME banking**: the HKMA offshore RMB liquidity facility, and Bank of East Asia’s OneBiz cross-border payments for SMEs expanding overseas."
     ],
     "week:2026-12-14": [
-      "Airwallex is the common name this week: more **local Latin American payment rails**, and real-time Spend budgets."
+      "Both moves expand **local-currency cross-border payments**: Airwallex added **local Latin American payment rails** and real-time Spend budgets, while Aspire brought **local MYR, IDR, PHP and VND accounts** to Hong Kong businesses for collections and payouts in Southeast Asia."
     ],
     "week:2026-12-21": [
       "The Greater Bay Area data-platform linkage and the reported Kingdee and Yonyou attacks do not share a meaningful common theme."
     ],
     "month:2026-01": [
-      "January pairs **cargo-data trade finance** (the HKMA CargoX Recommendation Report and PAObank's Port Community System pilot) with Dah Sing's **SME multi-currency business debit card**."
+      "January pairs **cargo-data trade finance** (the HKMA CargoX Recommendation Report and PAObank's Port Community System pilot) with **SME cross-border payments** (Dah Sing's multi-currency business debit card and Aspire's local CNY payouts to China)."
     ],
     "month:2026-03": [
       "March’s confirmed move is the **Shanghai–Hong Kong MoU** tying digitised cargo trade to CDI and CargoX."
@@ -1644,7 +1730,7 @@ window.__SME_INSIGHT_DATA__ = {
       "July combines Airwallex **AgentOS** for operating accounts through AI agents with Shanghai Commercial Bank's **in-branch robotic safe deposit** service."
     ],
     "month:2026-09": [
-      "September combines Airwallex **T:0** AI-native accounting, China CITIC Bank International's **Payment Connect southbound merchant receivables** for SME merchants, and **DBS Joy agentic AI** for corporates and SMEs."
+      "September combines **AI access to business accounts** (Aspire MCP), Airwallex **T:0** AI-native accounting, China CITIC Bank International's **Payment Connect southbound merchant receivables** for SME merchants, and **DBS Joy agentic AI** for corporates and SMEs."
     ],
     "month:2026-10": [
       "October combines **CDI / CargoX** data moves (HKMA Solution Day results and HSBC's expanded data partnerships) with HSBC **HSBCnio** embedded transaction banking for corporate and institutional clients."
@@ -1653,12 +1739,12 @@ window.__SME_INSIGHT_DATA__ = {
       "November spans **agentic finance policy** (Project SAGE), **offshore trade payments** (XTransfer–BOCHK), a **multi-currency business card** (Currenxie), **ERP sync** (DualEntry–Airwallex) and **cybersecurity** measures for SMEs."
     ],
     "month:2026-12": [
-      "December combines **cross-border SME banking** (OneBiz, CNH liquidity, LATAM rails, GBA validation) with **ERP-link security** risk."
+      "December combines **cross-border SME banking** (OneBiz, CNH liquidity, Airwallex LATAM rails, Aspire local Southeast Asian currency accounts for Hong Kong businesses, and GBA validation) with **ERP-link security** risk."
     ],
     "all": [
       "Across 2026, **CDI / CargoX** and the Greater Bay Area validation linkage dominate Data & Applied insights, joined by PAObank's Port Community System pilot.",
-      "Connected Banking is defined by **ERP and accounting sync**, **AI-agent and embedded access** (Airwallex AgentOS, HSBC HSBCnio), and the **security of ERP payment links**.",
-      "Offshore Banking includes **multi-currency business cards** with no FX transaction fees from Dah Sing and Currenxie, alongside cross-border payment and collection propositions, including China CITIC Bank International's Payment Connect southbound merchant receivables.",
+      "Connected Banking is defined by **ERP and accounting sync**, **AI-agent and embedded access** (Airwallex AgentOS, Aspire MCP, HSBC HSBCnio), and the **security of ERP payment links**.",
+      "Offshore Banking includes **multi-currency business cards** with no FX transaction fees from Dah Sing and Currenxie, alongside cross-border payment and collection propositions, including China CITIC Bank International's Payment Connect southbound merchant receivables and Aspire's local CNY payouts to China.",
       "Conversational banking moved from **DBS Joy agentic** product delivery to **HKMA Project SAGE** governance."
     ],
     "week:2026-07-13": [
@@ -1669,6 +1755,9 @@ window.__SME_INSIGHT_DATA__ = {
     ],
     "week:2026-10-26": [
       "The week's only confirmed move is HSBC **HSBCnio**, which brings transaction banking into corporate and institutional clients' channels, workflows and APIs."
+    ],
+    "week:2026-08-31": [
+      "The week's only confirmed move is **Aspire MCP**, which connects an Aspire account to AI assistants, alongside the launch of multi-currency cards in Hong Kong."
     ]
   }
 };
@@ -1782,7 +1871,10 @@ window.__SME_INSIGHT_DATA__ = {
       "<div><dt>4. Implication for the Bank</dt><dd>" + escapeHtml(f.bankImplication) + "</dd></div>" +
       "<div><dt>5. Target customer</dt><dd>" + escapeHtml(f.targetCustomer || "Not specified") + "</dd></div>" +
       '<div><dt>6. Source</dt><dd><a class="source" href="' + f.sourceUrl + '" target="_blank" rel="noopener">' +
-      escapeHtml(f.sourceName || f.sourceUrl) + "</a></dd></div>" +
+      escapeHtml(f.sourceName || f.sourceUrl) + "</a>" +
+      (f.id === "2026-12-16-aspire-hong-kong-sea-local-accounts" && f.additionalSources
+        ? f.additionalSources.map((a) => '<br><a class="source" href="' + escapeHtml(a.url) + '" target="_blank" rel="noopener">' + escapeHtml(a.name) + "</a>").join("")
+        : "") + "</dd></div>" +
       "</dl></article>"
     );
   }
@@ -1957,7 +2049,9 @@ window.__SME_INSIGHT_DATA__ = {
     "2026-11-02-xtransfer-bochk": "the XTransfer–Bank of China (Hong Kong) cross-border collections partnership",
     "2026-01-22-dah-sing-328-multicurrency-card": "Dah Sing’s Business Multi-Currency Mastercard Debit Card for SMEs",
     "2026-11-03-currenxie-global-visa-card": "Currenxie’s multi-currency Global Visa card for businesses",
-    "2026-09-23-cncbi-payment-connect-merchant": "China CITIC Bank International’s Payment Connect southbound merchant receivables"
+    "2026-09-23-cncbi-payment-connect-merchant": "China CITIC Bank International’s Payment Connect southbound merchant receivables",
+    "2026-01-22-aspire-local-cny-payouts": "Aspire’s local CNY payouts to China",
+    "2026-12-16-aspire-hong-kong-sea-local-accounts": "Aspire’s local Southeast Asian currency accounts for Hong Kong businesses"
   };
   const ERP_SECURITY = {
     "2026-11-30-gov-cyber-18": "the Government’s cybersecurity measures",
